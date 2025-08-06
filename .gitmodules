@@ -1,0 +1,12 @@
+[submodule "src/diffdrive_arduino"]
+	path = src/diffdrive_arduino
+	url = https://github.com/joshnewans/diffdrive_arduino.git
+[submodule "src/slam_toolbox"]
+	path = src/slam_toolbox
+	url = https://github.com/SlamToolbox/slam_toolbox.git
+[submodule "src/rplidar_ros"]
+	path = src/rplidar_ros
+	url = https://github.com/Slamtec/rplidar_ros.git
+[submodule "src/serial"]
+	path = src/serial
+	url = https://github.com/wjwwood/serial.git

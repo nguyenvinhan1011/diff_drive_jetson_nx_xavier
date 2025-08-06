@@ -1,0 +1,86 @@
+[0.128s] Invoking command in '/home/andeptrai/dev_ws/build/diffdrive_arduino': AMENT_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:/opt/ros/foxy LD_LIBRARY_PATH=/home/andeptrai/dev_ws/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/andeptrai/dev_ws/src/diffdrive_arduino -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/diffdrive_arduino
+[0.589s] -- The C compiler identification is GNU 9.4.0
+[0.987s] -- The CXX compiler identification is GNU 9.4.0
+[1.008s] -- Check for working C compiler: /usr/bin/cc
+[1.835s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.850s] -- Detecting C compiler ABI info
+[2.719s] -- Detecting C compiler ABI info - done
+[2.887s] -- Detecting C compile features
+[2.888s] -- Detecting C compile features - done
+[2.918s] -- Check for working CXX compiler: /usr/bin/c++
+[3.627s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[3.634s] -- Detecting CXX compiler ABI info
+[4.503s] -- Detecting CXX compiler ABI info - done
+[4.576s] -- Detecting CXX compile features
+[4.578s] -- Detecting CXX compile features - done
+[4.589s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[4.769s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[4.771s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.691s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.863s] -- Found serial: 1.2.1 (/home/andeptrai/dev_ws/install/serial/share/serial/cmake)
+[6.015s] -- Found hardware_interface: 0.11.0 (/opt/ros/foxy/share/hardware_interface/cmake)
+[6.150s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.177s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[6.665s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[6.773s] -- Found FastRTPS: /opt/ros/foxy/include  
+[7.130s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.721s] -- Found controller_manager: 0.11.0 (/opt/ros/foxy/share/controller_manager/cmake)
+[11.128s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[11.134s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[11.141s] -- Looking for pthread.h
+[12.000s] -- Looking for pthread.h - found
+[12.000s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[12.998s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[12.998s] -- Looking for pthread_create in pthreads
+[13.443s] -- Looking for pthread_create in pthreads - not found
+[13.444s] -- Looking for pthread_create in pthread
+[13.811s] -- Looking for pthread_create in pthread - found
+[13.817s] -- Found Threads: TRUE  
+[16.479s] -- Configuring done
+[17.098s] -- Generating done
+[17.177s] -- Build files have been written to: /home/andeptrai/dev_ws/build/diffdrive_arduino
+[17.209s] Invoked command in '/home/andeptrai/dev_ws/build/diffdrive_arduino' returned '0': AMENT_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:/opt/ros/foxy LD_LIBRARY_PATH=/home/andeptrai/dev_ws/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/andeptrai/dev_ws/src/diffdrive_arduino -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/diffdrive_arduino
+[17.217s] Invoking command in '/home/andeptrai/dev_ws/build/diffdrive_arduino': AMENT_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:/opt/ros/foxy LD_LIBRARY_PATH=/home/andeptrai/dev_ws/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/andeptrai/dev_ws/build/diffdrive_arduino -- -j4 -l4
+[17.514s] [35m[1mScanning dependencies of target fake_robot[0m
+[17.515s] [35m[1mScanning dependencies of target diffdrive_arduino[0m
+[17.767s] [ 14%] [32mBuilding CXX object CMakeFiles/diffdrive_arduino.dir/src/diffdrive_arduino.cpp.o[0m
+[17.793s] [ 28%] [32mBuilding CXX object CMakeFiles/diffdrive_arduino.dir/src/wheel.cpp.o[0m
+[17.839s] [ 42%] [32mBuilding CXX object CMakeFiles/fake_robot.dir/src/fake_robot.cpp.o[0m
+[17.842s] [ 57%] [32mBuilding CXX object CMakeFiles/diffdrive_arduino.dir/src/arduino_comms.cpp.o[0m
+[19.216s] [ 71%] [32mBuilding CXX object CMakeFiles/fake_robot.dir/src/wheel.cpp.o[0m
+[27.551s] [ 85%] [32m[1mLinking CXX shared library libfake_robot.so[0m
+[28.121s] [100%] [32m[1mLinking CXX shared library libdiffdrive_arduino.so[0m
+[28.339s] [100%] Built target fake_robot
+[28.793s] [100%] Built target diffdrive_arduino
+[28.943s] Invoked command in '/home/andeptrai/dev_ws/build/diffdrive_arduino' returned '0': AMENT_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:/opt/ros/foxy LD_LIBRARY_PATH=/home/andeptrai/dev_ws/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/andeptrai/dev_ws/build/diffdrive_arduino -- -j4 -l4
+[28.953s] Invoking command in '/home/andeptrai/dev_ws/build/diffdrive_arduino': AMENT_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:/opt/ros/foxy LD_LIBRARY_PATH=/home/andeptrai/dev_ws/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/andeptrai/dev_ws/build/diffdrive_arduino
+[28.987s] -- Install configuration: ""
+[28.989s] -- Execute custom install script
+[28.991s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino//robot_hardware.xml
+[29.027s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino//fake_robot_hardware.xml
+[29.065s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so
+[29.101s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/lib/libfake_robot.so
+[29.153s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/controllers/robot_controller_example.yaml
+[29.199s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/fake_robot.launch.py
+[29.242s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/test_robot.launch.py
+[29.291s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.sh
+[29.336s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.dsv
+[29.382s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/ament_index/resource_index/package_run_dependencies/diffdrive_arduino
+[29.426s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/ament_index/resource_index/parent_prefix_path/diffdrive_arduino
+[29.477s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.sh
+[29.514s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.dsv
+[29.560s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.sh
+[29.603s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.dsv
+[29.652s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.bash
+[29.695s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.sh
+[29.743s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.zsh
+[29.782s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.dsv
+[29.827s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv
+[29.872s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/ament_index/resource_index/packages/diffdrive_arduino
+[29.919s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/diffdrive_arduino
+[29.964s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_libraries-extras.cmake
+[30.008s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_dependencies-extras.cmake
+[30.054s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig.cmake
+[30.093s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig-version.cmake
+[30.139s] -- Symlinking: /home/andeptrai/dev_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.xml
+[30.208s] Invoked command in '/home/andeptrai/dev_ws/build/diffdrive_arduino' returned '0': AMENT_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/andeptrai/dev_ws/install/serial:/opt/ros/foxy LD_LIBRARY_PATH=/home/andeptrai/dev_ws/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/andeptrai/dev_ws/build/diffdrive_arduino

@@ -1,0 +1,663 @@
+[0.148s] Invoking command in '/home/andeptrai/dev_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/andeptrai/dev_ws/src/slam_toolbox -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/slam_toolbox
+[0.249s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.366s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.294s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.329s] -- Found message_filters: 3.2.7 (/opt/ros/foxy/share/message_filters/cmake)
+[1.335s] -- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+[1.407s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.421s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.859s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.389s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[2.522s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[2.527s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.960s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[3.181s] -- Found tf2: 0.13.14 (/opt/ros/foxy/share/tf2/cmake)
+[3.214s] -- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)
+[4.207s] -- Found visualization_msgs: 2.0.5 (/opt/ros/foxy/share/visualization_msgs/cmake)
+[4.573s] -- Found pluginlib: 2.5.4 (/opt/ros/foxy/share/pluginlib/cmake)
+[4.574s] -- Found tf2_geometry_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_geometry_msgs/cmake)
+[4.575s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)
+[4.580s] -- Found tf2_sensor_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_sensor_msgs/cmake)
+[4.632s] -- Found std_srvs: 2.0.5 (/opt/ros/foxy/share/std_srvs/cmake)
+[4.665s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[4.699s] -- Found nav2_map_server: 0.4.7 (/opt/ros/foxy/share/nav2_map_server/cmake)
+[4.705s] -- Found rviz_common: 8.2.8 (/opt/ros/foxy/share/rviz_common/cmake)
+[4.745s] -- Setting OGRE_DIR to: '/opt/ros/foxy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[4.755s] -- Found OGRE
+[4.756s] --   static     : OFF
+[4.757s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[4.758s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[4.760s] --   media      : /opt/ros/foxy/opt/rviz_ogre_vendor/share/OGRE/Media
+[4.761s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[4.762s] -- OGRE_LIBRARY_DIRS: /opt/ros/foxy/opt/rviz_ogre_vendor/lib
+[4.763s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[4.764s] -- OGRE_PLUGIN_DIR: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/OGRE
+[4.765s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[4.767s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[4.768s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[4.768s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/foxy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[4.768s] -- Could not find freeimage library
+[4.879s] -- rviz_ogre_vendor::RenderSystem_GL for IMPORTED_LOCATION_RELEASE: _render_system_gl_static_library_abs-NOTFOUND
+[4.879s] -- rviz_ogre_vendor::RenderSystem_GL for IMPORTED_LOCATION_DEBUG: _render_system_gl_static_library_abs-NOTFOUND
+[4.886s] -- library: libassimp.so.5
+[4.954s] -- library: /usr/lib/aarch64-linux-gnu/libcurl.so
+[5.183s] -- Setting yaml-cpp_DIR to: '/opt/ros/foxy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/lib/cmake/yaml-cpp'
+[5.196s] -- Found rviz_default_plugins: 8.2.8 (/opt/ros/foxy/share/rviz_default_plugins/cmake)
+[6.361s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0") found components: system serialization filesystem thread 
+[6.694s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.1") 
+[6.710s] -- Found CSPARSE: /usr/include/suitesparse  
+[6.835s] -- Found CHOLMOD: /usr/include/suitesparse  
+[6.843s] -- Looking for sgemm_
+[7.291s] -- Looking for sgemm_ - not found
+[7.352s] -- Looking for dgemm_
+[7.726s] -- Looking for dgemm_ - found
+[7.729s] -- Found BLAS: /usr/lib/aarch64-linux-gnu/libf77blas.so;/usr/lib/aarch64-linux-gnu/libatlas.so  
+[7.738s] -- Looking for cheev_
+[8.198s] -- Looking for cheev_ - not found
+[8.225s] -- Looking for cheev_
+[8.618s] -- Looking for cheev_ - found
+[8.619s] -- A library with LAPACK API found.
+[8.666s] -- Found CXSparse: /usr/include/suitesparse (found suitable version "3.2.0", minimum required is "3.2.0") 
+[8.834s] -- Found AMD headers in: /usr/include/suitesparse
+[8.836s] -- Found AMD library: /usr/lib/aarch64-linux-gnu/libamd.so
+[8.837s] -- Found CAMD headers in: /usr/include/suitesparse
+[8.840s] -- Found CAMD library: /usr/lib/aarch64-linux-gnu/libcamd.so
+[8.841s] -- Found CCOLAMD headers in: /usr/include/suitesparse
+[8.843s] -- Found CCOLAMD library: /usr/lib/aarch64-linux-gnu/libccolamd.so
+[8.845s] -- Found CHOLMOD headers in: /usr/include/suitesparse
+[8.847s] -- Found CHOLMOD library: /usr/lib/aarch64-linux-gnu/libcholmod.so
+[8.848s] -- Found COLAMD headers in: /usr/include/suitesparse
+[8.850s] -- Found COLAMD library: /usr/lib/aarch64-linux-gnu/libcolamd.so
+[8.852s] -- Found SPQR headers in: /usr/include/suitesparse
+[8.854s] -- Found SPQR library: /usr/lib/aarch64-linux-gnu/libspqr.so
+[8.856s] -- Found Config headers in: /usr/include/suitesparse
+[8.858s] -- Found Config library: /usr/lib/aarch64-linux-gnu/libsuitesparseconfig.so
+[9.006s] -- Found Intel Thread Building Blocks (TBB) library (2020.1 / 11101) include location: . Assuming SuiteSparseQR was compiled with TBB.
+[9.007s] -- Looking for shm_open in rt
+[9.328s] -- Looking for shm_open in rt - found
+[9.333s] -- Adding librt to SuiteSparse_config libraries (required on Linux & Unix [not OSX] if SuiteSparse is compiled with timing).
+[9.352s] -- Could NOT find METIS (missing: METIS_INCLUDE_DIR METIS_LIBRARY) 
+[9.355s] -- Found SuiteSparse: /usr/include/suitesparse (found suitable version "5.7.1", minimum required is "5.7.1") found components: AMD CAMD CCOLAMD CHOLMOD COLAMD SPQR Config 
+[9.359s] -- Found required Ceres dependency: Eigen version 3.3.7 in /usr/lib/cmake/eigen3
+[9.366s] -- Found required Ceres dependency: glog
+[9.378s] -- Found required Ceres dependency: gflags
+[9.380s] -- Found Ceres version: 2.1.0 installed in: /usr/local with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]
+[9.662s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[11.826s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[14.334s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[15.881s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[16.120s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[16.264s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[16.540s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[16.541s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[16.542s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[16.542s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so
+[16.635s] -- Found PythonExtra: .so  
+[18.020s] -- Configuring done
+[20.478s] -- Generating done
+[20.882s] -- Build files have been written to: /home/andeptrai/dev_ws/build/slam_toolbox
+[20.945s] Invoked command in '/home/andeptrai/dev_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/andeptrai/dev_ws/src/slam_toolbox -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/slam_toolbox
+[20.985s] Invoking command in '/home/andeptrai/dev_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/andeptrai/dev_ws/build/slam_toolbox -- -j4 -l4
+[21.183s] [35m[1mScanning dependencies of target kartoSlamToolbox[0m
+[21.187s] [35m[1mScanning dependencies of target slam_toolbox__cpp[0m
+[21.201s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[21.238s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[21.417s] [  3%] [32mBuilding CXX object lib/karto_sdk/CMakeFiles/kartoSlamToolbox.dir/src/Karto.cpp.o[0m
+[21.450s] [  3%] [32mBuilding CXX object lib/karto_sdk/CMakeFiles/kartoSlamToolbox.dir/src/Mapper.cpp.o[0m
+[26.384s] [  3%] Built target slam_toolbox__cpp
+[26.573s] [  4%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[26.585s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_generator_c[0m
+[26.948s] [  4%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/pause__functions.c.o[0m
+[27.737s] [  5%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/clear_queue__functions.c.o[0m
+[28.588s] [  6%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/toggle_interactive__functions.c.o[0m
+[29.353s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_cpp[0m
+[29.373s] [  7%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/clear__functions.c.o[0m
+[29.984s] [  8%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/pause__type_support.cpp.o[0m
+[30.036s] [  8%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/save_map__functions.c.o[0m
+[30.811s] [  9%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/loop_closure__functions.c.o[0m
+[31.449s] [  9%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/clear_queue__type_support.cpp.o[0m
+[31.488s] [ 10%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/merge_maps__functions.c.o[0m
+[32.322s] [ 11%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/add_submap__functions.c.o[0m
+[32.980s] [ 12%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/toggle_interactive__type_support.cpp.o[0m
+[33.188s] [ 12%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/deserialize_pose_graph__functions.c.o[0m
+[34.094s] [ 13%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_generator_c.dir/rosidl_generator_c/slam_toolbox/srv/detail/serialize_pose_graph__functions.c.o[0m
+[34.463s] [ 14%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/clear__type_support.cpp.o[0m
+[35.090s] [ 15%] [32m[1mLinking C shared library libslam_toolbox__rosidl_generator_c.so[0m
+[35.532s] [ 15%] Built target slam_toolbox__rosidl_generator_c
+[35.654s] [ 16%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[36.081s] [ 17%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/save_map__type_support.cpp.o[0m
+[37.612s] [ 17%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/loop_closure__type_support.cpp.o[0m
+[39.119s] [ 18%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/merge_maps__type_support.cpp.o[0m
+[40.140s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_fastrtps_cpp[0m
+[40.755s] [ 19%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/add_submap__type_support.cpp.o[0m
+[40.760s] [ 20%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/pause__type_support.cpp.o[0m
+[42.350s] [ 20%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/deserialize_pose_graph__type_support.cpp.o[0m
+[43.087s] [ 20%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/clear_queue__type_support.cpp.o[0m
+[44.083s] [ 21%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/slam_toolbox/srv/serialize_pose_graph__type_support.cpp.o[0m
+[45.276s] [ 22%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/toggle_interactive__type_support.cpp.o[0m
+[45.831s] [ 23%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_cpp.so[0m
+[46.117s] [ 23%] Built target slam_toolbox__rosidl_typesupport_cpp
+[46.259s] [ 24%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[47.475s] [ 25%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/clear__type_support.cpp.o[0m
+[49.845s] [ 26%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/save_map__type_support.cpp.o[0m
+[50.139s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_introspection_c[0m
+[50.656s] [ 27%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/pause__type_support.c.o[0m
+[51.016s] [ 27%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/clear_queue__type_support.c.o[0m
+[51.372s] [ 28%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/toggle_interactive__type_support.c.o[0m
+[51.768s] [ 29%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/clear__type_support.c.o[0m
+[52.137s] [ 29%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/save_map__type_support.c.o[0m
+[52.150s] [ 29%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/loop_closure__type_support.cpp.o[0m
+[52.593s] [ 30%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/loop_closure__type_support.c.o[0m
+[53.045s] [ 31%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/merge_maps__type_support.c.o[0m
+[53.426s] [ 32%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/add_submap__type_support.c.o[0m
+[53.818s] [ 32%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.c.o[0m
+[54.202s] [ 33%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/slam_toolbox/srv/detail/serialize_pose_graph__type_support.c.o[0m
+[54.448s] [ 34%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/merge_maps__type_support.cpp.o[0m
+[54.605s] [ 35%] [32m[1mLinking C shared library libslam_toolbox__rosidl_typesupport_introspection_c.so[0m
+[54.925s] [ 35%] Built target slam_toolbox__rosidl_typesupport_introspection_c
+[54.984s] [ 36%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[56.814s] [ 37%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/add_submap__type_support.cpp.o[0m
+[57.793s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_c[0m
+[58.075s] [ 37%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/pause__type_support.cpp.o[0m
+[58.418s] [ 38%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/clear_queue__type_support.cpp.o[0m
+[58.730s] [ 39%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/toggle_interactive__type_support.cpp.o[0m
+[59.034s] [ 39%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/clear__type_support.cpp.o[0m
+[59.376s] [ 40%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/save_map__type_support.cpp.o[0m
+[59.530s] [ 41%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/deserialize_pose_graph__type_support.cpp.o[0m
+[59.727s] [ 42%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/loop_closure__type_support.cpp.o[0m
+[60.042s] [ 43%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/merge_maps__type_support.cpp.o[0m
+[60.408s] [ 43%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/add_submap__type_support.cpp.o[0m
+[60.722s] [ 44%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/deserialize_pose_graph__type_support.cpp.o[0m
+[61.030s] [ 45%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_c.dir/rosidl_typesupport_c/slam_toolbox/srv/serialize_pose_graph__type_support.cpp.o[0m
+[61.365s] [ 46%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_c.so[0m
+[61.608s] [ 46%] Built target slam_toolbox__rosidl_typesupport_c
+[61.807s] [ 47%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[62.005s] [ 47%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/slam_toolbox/srv/detail/dds_fastrtps/serialize_pose_graph__type_support.cpp.o[0m
+[64.502s] [ 48%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_fastrtps_cpp.so[0m
+[65.264s] [ 48%] Built target slam_toolbox__rosidl_typesupport_fastrtps_cpp
+[65.613s] [ 49%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[65.627s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_introspection_cpp[0m
+[65.930s] [ 50%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/pause__type_support.cpp.o[0m
+[67.622s] [ 51%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/clear_queue__type_support.cpp.o[0m
+[69.510s] [ 51%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/toggle_interactive__type_support.cpp.o[0m
+[69.782s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_fastrtps_c[0m
+[70.479s] [ 51%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/pause__type_support_c.cpp.o[0m
+[71.258s] [ 52%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/clear__type_support.cpp.o[0m
+[72.416s] [ 53%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/clear_queue__type_support_c.cpp.o[0m
+[72.961s] [ 54%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/save_map__type_support.cpp.o[0m
+[74.609s] [ 55%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/toggle_interactive__type_support_c.cpp.o[0m
+[74.613s] [ 55%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/loop_closure__type_support.cpp.o[0m
+[76.215s] [ 56%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/merge_maps__type_support.cpp.o[0m
+[76.669s] [ 57%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/clear__type_support_c.cpp.o[0m
+[77.815s] [ 58%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/add_submap__type_support.cpp.o[0m
+[78.576s] [ 58%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/save_map__type_support_c.cpp.o[0m
+[79.473s] [ 59%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.cpp.o[0m
+[80.512s] [ 60%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/loop_closure__type_support_c.cpp.o[0m
+[81.117s] [ 60%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/slam_toolbox/srv/detail/serialize_pose_graph__type_support.cpp.o[0m
+[82.532s] [ 61%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/merge_maps__type_support_c.cpp.o[0m
+[82.898s] [ 62%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_introspection_cpp.so[0m
+[83.117s] [ 63%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/add_submap__type_support_c.cpp.o[0m
+[83.256s] [ 63%] Built target slam_toolbox__rosidl_typesupport_introspection_cpp
+[83.423s] [ 63%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/deserialize_pose_graph__type_support_c.cpp.o[0m
+[84.642s] [ 64%] [32mBuilding CXX object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/slam_toolbox/srv/detail/serialize_pose_graph__type_support_c.cpp.o[0m
+[86.484s] [ 65%] [32m[1mLinking CXX shared library libslam_toolbox__rosidl_typesupport_fastrtps_c.so[0m
+[86.880s] [ 65%] Built target slam_toolbox__rosidl_typesupport_fastrtps_c
+[86.932s] [35m[1mScanning dependencies of target slam_toolbox[0m
+[86.996s] [ 65%] Built target slam_toolbox
+[87.046s] [ 65%] [34m[1mGenerating rviz_plugin/moc_slam_toolbox_rviz_plugin.cpp[0m
+[87.048s] [35m[1mScanning dependencies of target slam_toolbox__py[0m
+[87.099s] [ 66%] [34m[1mGenerating Python code for ROS interfaces[0m
+[87.268s] [35m[1mScanning dependencies of target SlamToolboxPlugin[0m
+[89.421s] [ 67%] [32mBuilding CXX object CMakeFiles/SlamToolboxPlugin.dir/rviz_plugin/slam_toolbox_rviz_plugin.cpp.o[0m
+[89.449s] [ 68%] [32mBuilding CXX object CMakeFiles/SlamToolboxPlugin.dir/rviz_plugin/moc_slam_toolbox_rviz_plugin.cpp.o[0m
+[94.603s] [ 68%] Built target slam_toolbox__py
+[94.788s] [35m[1mScanning dependencies of target slam_toolbox__python[0m
+[95.640s] [ 69%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_pause_s.c.o[0m
+[96.727s] [ 69%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_clear_queue_s.c.o[0m
+[97.590s] [ 70%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_toggle_interactive_s.c.o[0m
+[98.390s] [ 71%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_clear_s.c.o[0m
+[99.156s] [ 72%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_save_map_s.c.o[0m
+[100.142s] [ 72%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_loop_closure_s.c.o[0m
+[100.912s] [ 73%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_merge_maps_s.c.o[0m
+[101.683s] [ 74%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_add_submap_s.c.o[0m
+[102.540s] [ 75%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_deserialize_pose_graph_s.c.o[0m
+[103.470s] [ 75%] [32mBuilding C object CMakeFiles/slam_toolbox__python.dir/rosidl_generator_py/slam_toolbox/srv/_serialize_pose_graph_s.c.o[0m
+[104.281s] [ 76%] [32m[1mLinking C shared library rosidl_generator_py/slam_toolbox/libslam_toolbox__python.so[0m
+[104.541s] [ 76%] Built target slam_toolbox__python
+[104.726s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_fastrtps_c__pyext[0m
+[105.171s] [ 76%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/slam_toolbox/_slam_toolbox_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[107.409s] [ 77%] [32m[1mLinking CXX shared library rosidl_generator_py/slam_toolbox/slam_toolbox_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so[0m
+[107.963s] [ 77%] Built target slam_toolbox__rosidl_typesupport_fastrtps_c__pyext
+[108.010s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_introspection_c__pyext[0m
+[108.122s] [35m[1mScanning dependencies of target slam_toolbox__rosidl_typesupport_c__pyext[0m
+[108.367s] [ 78%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/slam_toolbox/_slam_toolbox_s.ep.rosidl_typesupport_c.c.o[0m
+[108.371s] [ 78%] [32mBuilding C object CMakeFiles/slam_toolbox__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/slam_toolbox/_slam_toolbox_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[110.352s] [ 79%] [32m[1mLinking C shared library rosidl_generator_py/slam_toolbox/slam_toolbox_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so[0m
+[110.354s] [ 79%] [32m[1mLinking C shared library rosidl_generator_py/slam_toolbox/slam_toolbox_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so[0m
+[110.580s] [ 79%] Built target slam_toolbox__rosidl_typesupport_c__pyext
+[110.691s] [ 79%] Built target slam_toolbox__rosidl_typesupport_introspection_c__pyext
+[130.339s] [ 80%] [32m[1mLinking CXX shared library libkartoSlamToolbox.so[0m
+[132.093s] [ 80%] Built target kartoSlamToolbox
+[132.149s] [35m[1mScanning dependencies of target ceres_solver_plugin[0m
+[132.158s] [35m[1mScanning dependencies of target toolbox_common[0m
+[132.698s] [ 81%] [32mBuilding CXX object CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o[0m
+[134.383s] [ 82%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/map_saver.cpp.o[0m
+[134.403s] [ 83%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/slam_toolbox_common.cpp.o[0m
+[149.768s] In file included from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:18[m[K,
+[149.773s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:9[m[K:
+[149.776s] [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_utils.h:50:48:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+[149.780s]    50 |   static ceres::LocalParameterization * Create([01;35m[K)[m[K
+[149.783s]       |                                                [01;35m[K^[m[K
+[149.786s] In file included from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:10[m[K,
+[149.789s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:9[m[K:
+[149.791s] [01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[149.793s]   121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+[149.796s]       |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[149.800s] In file included from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:18[m[K,
+[149.803s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:9[m[K:
+[149.805s] [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_utils.h:[m[K In static member function ‘[01m[Kstatic ceres::LocalParameterization* AngleLocalParameterization::Create()[m[K’:
+[149.808s] [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_utils.h:52:23:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktemplate<class Functor, int kGlobalSize, int kLocalSize> class ceres::AutoDiffLocalParameterization[m[K’ is deprecated: Use AutoDiffManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+[149.814s]    52 |     return new ceres::[01;35m[KAutoDiffLocalParameterization[m[K<AngleLocalParameterization, 1, 1>;
+[149.814s]       |                       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[149.834s] In file included from [01m[K/usr/local/include/ceres/ceres.h:39[m[K,
+[149.835s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:11[m[K,
+[149.835s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:9[m[K:
+[149.835s] [01m[K/usr/local/include/ceres/autodiff_local_parameterization.h:114:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[149.836s]   114 |     [01;36m[KAutoDiffLocalParameterization[m[K : public LocalParameterization {
+[149.836s]       |     [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[150.976s] In file included from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:9[m[K:
+[150.976s] [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:[m[K At global scope:
+[150.977s] [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:69:34:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+[150.977s]    69 |   ceres::LocalParameterization * [01;35m[Kangle_local_parameterization_[m[K;
+[150.978s]       |                                  [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[150.979s] In file included from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:10[m[K,
+[150.980s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:9[m[K:
+[150.980s] [01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+[150.980s]   121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+[150.981s]       |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[151.172s] [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:[m[K In member function ‘[01m[Kvirtual void solver_plugins::CeresSolver::AddConstraint(karto::Edge<karto::LocalizedRangeScan>*)[m[K’:
+[151.175s] [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:329:34:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::SetParameterization(double*, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use SetManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+[151.176s]   329 |     angle_local_parameterization_[01;35m[K)[m[K;
+[151.177s]       |                                  [01;35m[K^[m[K
+[151.177s] In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K,
+[151.178s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:11[m[K,
+[151.178s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:9[m[K:
+[151.178s] [01m[K/usr/local/include/ceres/problem.h:395:8:[m[K [01;36m[Knote: [m[Kdeclared here
+[151.179s]   395 |   void [01;36m[KSetParameterization[m[K(double* values,
+[151.179s]       |        [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[151.179s] [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:331:34:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::SetParameterization(double*, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use SetManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+[151.180s]   331 |     angle_local_parameterization_[01;35m[K)[m[K;
+[151.181s]       |                                  [01;35m[K^[m[K
+[151.182s] In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K,
+[151.182s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.hpp:11[m[K,
+[151.182s]                  from [01m[K/home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp:9[m[K:
+[151.183s] [01m[K/usr/local/include/ceres/problem.h:395:8:[m[K [01;36m[Knote: [m[Kdeclared here
+[151.183s]   395 |   void [01;36m[KSetParameterization[m[K(double* values,
+[151.183s]       |        [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[157.140s] [ 83%] [32m[1mLinking CXX shared library libSlamToolboxPlugin.so[0m
+[164.385s] [ 83%] Built target SlamToolboxPlugin
+[164.557s] [ 83%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/loop_closure_assistant.cpp.o[0m
+[166.637s] [ 84%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/laser_utils.cpp.o[0m
+[192.582s] [ 85%] [32m[1mLinking CXX shared library libceres_solver_plugin.so[0m
+[196.005s] [ 85%] Built target ceres_solver_plugin
+[213.256s] [ 86%] [32mBuilding CXX object CMakeFiles/toolbox_common.dir/src/slam_mapper.cpp.o[0m
+[261.451s] [ 87%] [32m[1mLinking CXX shared library libtoolbox_common.so[0m
+[263.780s] [ 87%] Built target toolbox_common
+[263.827s] [35m[1mScanning dependencies of target lifelong_slam_toolbox[0m
+[263.829s] [35m[1mScanning dependencies of target sync_slam_toolbox[0m
+[263.831s] [35m[1mScanning dependencies of target async_slam_toolbox[0m
+[263.950s] [35m[1mScanning dependencies of target localization_slam_toolbox[0m
+[264.648s] [ 88%] [32mBuilding CXX object CMakeFiles/async_slam_toolbox.dir/src/slam_toolbox_async.cpp.o[0m
+[264.688s] [ 89%] [32mBuilding CXX object CMakeFiles/localization_slam_toolbox.dir/src/slam_toolbox_localization.cpp.o[0m
+[264.714s] [ 90%] [32mBuilding CXX object CMakeFiles/lifelong_slam_toolbox.dir/src/experimental/slam_toolbox_lifelong.cpp.o[0m
+[264.741s] [ 91%] [32mBuilding CXX object CMakeFiles/sync_slam_toolbox.dir/src/slam_toolbox_sync.cpp.o[0m
+[315.695s] [ 92%] [32m[1mLinking CXX shared library libasync_slam_toolbox.so[0m
+[318.289s] [ 92%] Built target async_slam_toolbox
+[320.347s] [ 93%] [32m[1mLinking CXX shared library liblifelong_slam_toolbox.so[0m
+[320.936s] [ 94%] [32m[1mLinking CXX shared library libsync_slam_toolbox.so[0m
+[322.140s] [ 94%] Built target lifelong_slam_toolbox
+[322.532s] [ 94%] Built target sync_slam_toolbox
+[336.859s] [ 94%] [32m[1mLinking CXX shared library liblocalization_slam_toolbox.so[0m
+[338.404s] [ 94%] Built target localization_slam_toolbox
+[338.452s] [35m[1mScanning dependencies of target lifelong_slam_toolbox_node[0m
+[338.453s] [35m[1mScanning dependencies of target async_slam_toolbox_node[0m
+[339.412s] [ 95%] [32mBuilding CXX object CMakeFiles/async_slam_toolbox_node.dir/src/slam_toolbox_async_node.cpp.o[0m
+[339.450s] [35m[1mScanning dependencies of target sync_slam_toolbox_node[0m
+[339.554s] [ 95%] [32mBuilding CXX object CMakeFiles/lifelong_slam_toolbox_node.dir/src/experimental/slam_toolbox_lifelong_node.cpp.o[0m
+[340.204s] [35m[1mScanning dependencies of target merge_maps_kinematic[0m
+[340.386s] [ 95%] [32mBuilding CXX object CMakeFiles/sync_slam_toolbox_node.dir/src/slam_toolbox_sync_node.cpp.o[0m
+[340.910s] [ 96%] [32mBuilding CXX object CMakeFiles/merge_maps_kinematic.dir/src/merge_maps_kinematic.cpp.o[0m
+[389.718s] [ 96%] [32m[1mLinking CXX executable async_slam_toolbox_node[0m
+[390.321s] [ 97%] [32m[1mLinking CXX executable sync_slam_toolbox_node[0m
+[390.344s] [ 98%] [32m[1mLinking CXX executable lifelong_slam_toolbox_node[0m
+[393.111s] [ 98%] Built target sync_slam_toolbox_node
+[393.197s] [ 98%] Built target lifelong_slam_toolbox_node
+[393.237s] [ 98%] Built target async_slam_toolbox_node
+[410.340s] [ 98%] [32m[1mLinking CXX executable merge_maps_kinematic[0m
+[412.650s] [ 98%] Built target merge_maps_kinematic
+[412.693s] [35m[1mScanning dependencies of target localization_slam_toolbox_node[0m
+[413.274s] [ 99%] [32mBuilding CXX object CMakeFiles/localization_slam_toolbox_node.dir/src/slam_toolbox_localization_node.cpp.o[0m
+[452.146s] [100%] [32m[1mLinking CXX executable localization_slam_toolbox_node[0m
+[454.115s] [100%] Built target localization_slam_toolbox_node
+[454.284s] Invoked command in '/home/andeptrai/dev_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/andeptrai/dev_ws/build/slam_toolbox -- -j4 -l4
+[454.305s] Invoking command in '/home/andeptrai/dev_ws/build/slam_toolbox': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/andeptrai/dev_ws/build/slam_toolbox
+[454.336s] -- Install configuration: "Release"
+[454.341s] -- Execute custom install script
+[454.346s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include//karto_sdk/Karto.h
+[454.381s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include//karto_sdk/Macros.h
+[454.417s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include//karto_sdk/Mapper.h
+[454.451s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include//karto_sdk/Math.h
+[454.486s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include//karto_sdk/Types.h
+[454.521s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include//karto_sdk/nanoflann.hpp
+[454.564s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include//karto_sdk/nanoflann_adaptors.h
+[454.616s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libkartoSlamToolbox.so
+[454.657s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/environment/library_path.sh
+[454.704s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/environment/library_path.dsv
+[454.745s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/package_run_dependencies/karto_sdk
+[454.798s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/parent_prefix_path/karto_sdk
+[454.977s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/environment/ament_prefix_path.sh
+[455.012s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/environment/ament_prefix_path.dsv
+[455.054s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/environment/path.sh
+[455.098s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/environment/path.dsv
+[455.144s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/local_setup.bash
+[455.182s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/local_setup.sh
+[455.228s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/local_setup.zsh
+[455.276s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/local_setup.dsv
+[455.321s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/package.dsv
+[455.367s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/packages/karto_sdk
+[455.408s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/cmake/ament_cmake_export_libraries-extras.cmake
+[455.455s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/cmake/ament_cmake_export_include_directories-extras.cmake
+[455.499s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/cmake/ament_cmake_export_dependencies-extras.cmake
+[455.550s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/cmake/karto_sdkConfig.cmake
+[455.588s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/cmake/karto_sdkConfig-version.cmake
+[455.636s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/karto_sdk/package.xml
+[455.681s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/rosidl_interfaces/slam_toolbox
+[455.732s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_generator_c__visibility_control.h
+[455.769s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/add_submap.h
+[455.808s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/clear.h
+[455.852s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/clear_queue.h
+[455.895s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/deserialize_pose_graph.h
+[455.937s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__functions.h
+[455.978s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__struct.h
+[456.022s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__type_support.h
+[456.064s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__functions.h
+[456.114s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__struct.h
+[456.158s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__type_support.h
+[456.204s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__functions.h
+[456.242s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__struct.h
+[456.285s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__type_support.h
+[456.328s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__functions.h
+[456.371s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__struct.h
+[456.414s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.h
+[456.457s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__functions.h
+[456.500s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__struct.h
+[456.544s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__type_support.h
+[456.589s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__functions.h
+[456.632s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__struct.h
+[456.674s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__type_support.h
+[456.722s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__functions.h
+[456.764s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__struct.h
+[456.805s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__type_support.h
+[456.846s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__functions.h
+[456.886s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__struct.h
+[456.929s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__type_support.h
+[456.970s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__functions.h
+[457.014s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__struct.h
+[457.049s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__type_support.h
+[457.084s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__functions.h
+[457.119s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__struct.h
+[457.152s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__type_support.h
+[457.187s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/loop_closure.h
+[457.224s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/merge_maps.h
+[457.267s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/pause.h
+[457.311s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/save_map.h
+[457.352s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/serialize_pose_graph.h
+[457.391s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/toggle_interactive.h
+[457.440s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/environment/library_path.sh
+[457.478s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/environment/library_path.dsv
+[457.524s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[457.560s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__rosidl_typesupport_fastrtps_c.h
+[457.596s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__rosidl_typesupport_fastrtps_c.h
+[457.634s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__rosidl_typesupport_fastrtps_c.h
+[457.676s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__rosidl_typesupport_fastrtps_c.h
+[457.719s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__rosidl_typesupport_fastrtps_c.h
+[457.762s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__rosidl_typesupport_fastrtps_c.h
+[457.802s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__rosidl_typesupport_fastrtps_c.h
+[457.845s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__rosidl_typesupport_fastrtps_c.h
+[457.887s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__rosidl_typesupport_fastrtps_c.h
+[457.931s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__rosidl_typesupport_fastrtps_c.h
+[457.975s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_fastrtps_c.so
+[458.025s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[458.065s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__rosidl_typesupport_fastrtps_cpp.hpp
+[458.112s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__rosidl_typesupport_fastrtps_cpp.hpp
+[458.155s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__rosidl_typesupport_fastrtps_cpp.hpp
+[458.194s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__rosidl_typesupport_fastrtps_cpp.hpp
+[458.234s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__rosidl_typesupport_fastrtps_cpp.hpp
+[458.278s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__rosidl_typesupport_fastrtps_cpp.hpp
+[458.323s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__rosidl_typesupport_fastrtps_cpp.hpp
+[458.374s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__rosidl_typesupport_fastrtps_cpp.hpp
+[458.419s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__rosidl_typesupport_fastrtps_cpp.hpp
+[458.460s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__rosidl_typesupport_fastrtps_cpp.hpp
+[458.510s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_fastrtps_cpp.so
+[458.553s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[458.593s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__rosidl_typesupport_introspection_c.h
+[458.633s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__rosidl_typesupport_introspection_c.h
+[458.822s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__rosidl_typesupport_introspection_c.h
+[458.857s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__rosidl_typesupport_introspection_c.h
+[458.897s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__rosidl_typesupport_introspection_c.h
+[458.945s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__rosidl_typesupport_introspection_c.h
+[458.987s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__rosidl_typesupport_introspection_c.h
+[459.032s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__rosidl_typesupport_introspection_c.h
+[459.073s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__rosidl_typesupport_introspection_c.h
+[459.111s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__rosidl_typesupport_introspection_c.h
+[459.165s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/msg/rosidl_generator_cpp__visibility_control.hpp
+[459.206s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/add_submap.hpp
+[459.252s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/clear.hpp
+[459.295s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/clear_queue.hpp
+[459.337s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/deserialize_pose_graph.hpp
+[459.380s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__builder.hpp
+[459.424s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__struct.hpp
+[459.468s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__traits.hpp
+[459.509s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__type_support.hpp
+[459.554s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__builder.hpp
+[459.596s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__struct.hpp
+[459.639s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__traits.hpp
+[459.679s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__type_support.hpp
+[459.723s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__builder.hpp
+[459.762s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__struct.hpp
+[459.813s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__traits.hpp
+[459.856s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__type_support.hpp
+[459.900s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__builder.hpp
+[459.941s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__struct.hpp
+[459.983s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__traits.hpp
+[460.024s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__type_support.hpp
+[460.065s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__builder.hpp
+[460.107s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__struct.hpp
+[460.152s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__traits.hpp
+[460.194s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__type_support.hpp
+[460.234s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__builder.hpp
+[460.283s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__struct.hpp
+[460.325s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__traits.hpp
+[460.369s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__type_support.hpp
+[460.411s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__builder.hpp
+[460.453s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__struct.hpp
+[460.494s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__traits.hpp
+[460.529s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__type_support.hpp
+[460.572s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__builder.hpp
+[460.612s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__struct.hpp
+[460.656s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__traits.hpp
+[460.700s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__type_support.hpp
+[460.741s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__builder.hpp
+[460.784s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__struct.hpp
+[460.828s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__traits.hpp
+[460.870s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__type_support.hpp
+[460.917s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__builder.hpp
+[460.962s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__struct.hpp
+[461.004s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__traits.hpp
+[461.047s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__type_support.hpp
+[461.087s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/loop_closure.hpp
+[461.127s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/merge_maps.hpp
+[461.181s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/pause.hpp
+[461.222s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/save_map.hpp
+[461.262s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/serialize_pose_graph.hpp
+[461.304s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/toggle_interactive.hpp
+[461.358s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/add_submap__rosidl_typesupport_introspection_cpp.hpp
+[461.398s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear__rosidl_typesupport_introspection_cpp.hpp
+[461.445s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/clear_queue__rosidl_typesupport_introspection_cpp.hpp
+[461.488s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/deserialize_pose_graph__rosidl_typesupport_introspection_cpp.hpp
+[461.531s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/loop_closure__rosidl_typesupport_introspection_cpp.hpp
+[461.572s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/merge_maps__rosidl_typesupport_introspection_cpp.hpp
+[461.612s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/pause__rosidl_typesupport_introspection_cpp.hpp
+[461.656s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/save_map__rosidl_typesupport_introspection_cpp.hpp
+[461.699s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/serialize_pose_graph__rosidl_typesupport_introspection_cpp.hpp
+[461.742s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/srv/detail/toggle_interactive__rosidl_typesupport_introspection_cpp.hpp
+[461.789s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/environment/pythonpath.sh
+[461.828s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/environment/pythonpath.dsv
+[461.878s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/__init__.py
+[461.929s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/__init__.py
+[461.970s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_add_submap.py
+[462.009s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_clear.py
+[462.041s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_clear_queue.py
+[462.083s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_deserialize_pose_graph.py
+[462.124s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_loop_closure.py
+[462.167s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_merge_maps.py
+[462.209s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_pause.py
+[462.251s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_save_map.py
+[462.293s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_serialize_pose_graph.py
+[462.336s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/srv/_toggle_interactive.py
+[462.385s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so
+[462.431s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so
+[462.476s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/slam_toolbox_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so
+[462.513s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__python.so
+[462.555s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/Pause.idl
+[462.592s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/ClearQueue.idl
+[462.634s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/ToggleInteractive.idl
+[462.679s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/Clear.idl
+[462.719s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/SaveMap.idl
+[462.764s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/LoopClosure.idl
+[462.810s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/MergeMaps.idl
+[462.851s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/AddSubmap.idl
+[462.897s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/DeserializePoseGraph.idl
+[462.937s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srv/SerializePoseGraph.idl
+[462.986s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/Pause.srv
+[463.032s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/Pause_Request.msg
+[463.075s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/Pause_Response.msg
+[463.118s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/ClearQueue.srv
+[463.165s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/ClearQueue_Request.msg
+[463.209s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/ClearQueue_Response.msg
+[463.251s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/ToggleInteractive.srv
+[463.297s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/ToggleInteractive_Request.msg
+[463.344s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/ToggleInteractive_Response.msg
+[463.386s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/Clear.srv
+[463.433s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/Clear_Request.msg
+[463.479s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/Clear_Response.msg
+[463.529s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/SaveMap.srv
+[463.570s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/SaveMap_Request.msg
+[463.606s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/SaveMap_Response.msg
+[463.808s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/LoopClosure.srv
+[463.843s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/LoopClosure_Request.msg
+[463.884s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/LoopClosure_Response.msg
+[463.930s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/MergeMaps.srv
+[463.971s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/MergeMaps_Request.msg
+[464.017s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/MergeMaps_Response.msg
+[464.066s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/AddSubmap.srv
+[464.112s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/AddSubmap_Request.msg
+[464.159s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/AddSubmap_Response.msg
+[464.207s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/DeserializePoseGraph.srv
+[464.247s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/DeserializePoseGraph_Request.msg
+[464.298s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/DeserializePoseGraph_Response.msg
+[464.343s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/SerializePoseGraph.srv
+[464.381s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/SerializePoseGraph_Request.msg
+[464.427s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/srvs/SerializePoseGraph_Response.msg
+[464.467s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox//rviz_plugins.xml
+[464.513s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox//solver_plugins.xml
+[464.563s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/slam_toolbox/async_slam_toolbox_node
+[464.607s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/slam_toolbox/sync_slam_toolbox_node
+[464.647s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/slam_toolbox/localization_slam_toolbox_node
+[464.695s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/slam_toolbox/lifelong_slam_toolbox_node
+[464.737s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/slam_toolbox/merge_maps_kinematic
+[464.783s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libtoolbox_common.so
+[464.830s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libSlamToolboxPlugin.so
+[464.873s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libceres_solver_plugin.so
+[464.918s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libasync_slam_toolbox.so
+[464.956s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libsync_slam_toolbox.so
+[464.997s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/liblocalization_slam_toolbox.so
+[465.052s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/lib/liblifelong_slam_toolbox.so
+[465.105s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/experimental/slam_toolbox_lifelong.hpp
+[465.143s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/get_pose_helper.hpp
+[465.187s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/laser_utils.hpp
+[465.235s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/loop_closure_assistant.hpp
+[465.275s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/map_saver.hpp
+[465.318s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/merge_maps_kinematic.hpp
+[465.364s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/serialization.hpp
+[465.407s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/slam_mapper.hpp
+[465.448s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/slam_toolbox_async.hpp
+[465.491s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/slam_toolbox_common.hpp
+[465.534s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/slam_toolbox_localization.hpp
+[465.579s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/slam_toolbox_sync.hpp
+[465.623s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/snap_utils.hpp
+[465.663s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/toolbox_msgs.hpp
+[465.703s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/toolbox_types.hpp
+[465.746s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/include/slam_toolbox/visualization_utils.hpp
+[465.806s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/launch/lifelong_launch.py
+[465.846s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/launch/localization_launch.py
+[465.891s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/launch/merge_maps_kinematic_launch.py
+[465.930s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/launch/offline_launch.py
+[465.970s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/launch/online_async_launch.py
+[466.015s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/launch/online_sync_launch.py
+[466.066s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_lifelong.yaml
+[466.103s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_localization.yaml
+[466.147s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_offline.yaml
+[466.187s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_online_async.yaml
+[466.234s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/config/mapper_params_online_sync.yaml
+[466.271s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/solver_plugins.xml
+[466.314s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/rviz_plugins.xml
+[466.356s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/package_run_dependencies/slam_toolbox
+[466.403s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/parent_prefix_path/slam_toolbox
+[466.447s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/environment/ament_prefix_path.sh
+[466.487s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/environment/ament_prefix_path.dsv
+[466.529s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/environment/path.sh
+[466.576s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/environment/path.dsv
+[466.619s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/local_setup.bash
+[466.664s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/local_setup.sh
+[466.702s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/local_setup.zsh
+[466.742s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/local_setup.dsv
+[466.789s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/package.dsv
+[466.834s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/packages/slam_toolbox
+[466.875s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/rviz_common__pluginlib__plugin/slam_toolbox
+[466.921s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/ament_index/resource_index/slam_toolbox__pluginlib__plugin/slam_toolbox
+[466.964s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/rosidl_cmake-extras.cmake
+[467.005s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/ament_cmake_export_dependencies-extras.cmake
+[467.055s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/ament_cmake_export_libraries-extras.cmake
+[467.091s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/ament_cmake_export_targets-extras.cmake
+[467.137s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/ament_cmake_export_include_directories-extras.cmake
+[467.181s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[467.227s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[467.268s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolboxConfig.cmake
+[467.301s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolboxConfig-version.cmake
+[467.335s] -- Symlinking: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/package.xml
+[467.372s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_generator_c.so
+[467.375s] -- Set runtime path of "/home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_generator_c.so" to ""
+[467.376s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_introspection_c.so
+[467.377s] -- Set runtime path of "/home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_introspection_c.so" to ""
+[467.378s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_c.so
+[467.381s] -- Set runtime path of "/home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_c.so" to ""
+[467.381s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_introspection_cpp.so
+[467.447s] -- Set runtime path of "/home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_introspection_cpp.so" to ""
+[467.448s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_cpp.so
+[467.451s] -- Set runtime path of "/home/andeptrai/dev_ws/install/slam_toolbox/lib/libslam_toolbox__rosidl_typesupport_cpp.so" to ""
+[467.882s] Compiling '/home/andeptrai/dev_ws/install/slam_toolbox/lib/python3.8/site-packages/slam_toolbox/__init__.py'...
+[467.897s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_generator_cExport.cmake
+[467.898s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_generator_cExport-release.cmake
+[467.899s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_introspection_cExport.cmake
+[467.900s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_introspection_cExport-release.cmake
+[467.901s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_cExport.cmake
+[467.902s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_cExport-release.cmake
+[467.902s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_generator_cppExport.cmake
+[467.903s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_introspection_cppExport.cmake
+[467.904s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_introspection_cppExport-release.cmake
+[467.905s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_cppExport.cmake
+[467.906s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/slam_toolbox__rosidl_typesupport_cppExport-release.cmake
+[467.907s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/SlamToolboxPluginExport.cmake
+[467.908s] -- Installing: /home/andeptrai/dev_ws/install/slam_toolbox/share/slam_toolbox/cmake/SlamToolboxPluginExport-release.cmake
+[467.922s] Invoked command in '/home/andeptrai/dev_ws/build/slam_toolbox' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/andeptrai/dev_ws/build/slam_toolbox

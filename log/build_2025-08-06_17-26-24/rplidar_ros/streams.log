@@ -1,0 +1,70 @@
+[0.098s] Invoking command in '/home/andeptrai/dev_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/andeptrai/dev_ws/src/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/rplidar_ros
+[0.173s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.266s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.931s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.964s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[1.102s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.116s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.660s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.964s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[1.969s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.542s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[2.876s] -- Found std_srvs: 2.0.5 (/opt/ros/foxy/share/std_srvs/cmake)
+[3.202s] -- Configuring done
+[3.303s] -- Generating done
+[3.343s] -- Build files have been written to: /home/andeptrai/dev_ws/build/rplidar_ros
+[3.373s] Invoked command in '/home/andeptrai/dev_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/andeptrai/dev_ws/src/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/rplidar_ros
+[3.384s] Invoking command in '/home/andeptrai/dev_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/andeptrai/dev_ws/build/rplidar_ros -- -j4 -l4
+[3.661s] [  5%] Built target rplidar_client
+[3.701s] [ 52%] Built target rplidar_node
+[3.708s] [100%] Built target rplidar_composition
+[3.764s] Invoked command in '/home/andeptrai/dev_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/andeptrai/dev_ws/build/rplidar_ros -- -j4 -l4
+[3.769s] Invoking command in '/home/andeptrai/dev_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/andeptrai/dev_ws/build/rplidar_ros
+[3.810s] -- Install configuration: ""
+[3.813s] -- Execute custom install script
+[3.817s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a1_launch.py
+[3.820s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m12_launch.py
+[3.820s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m7_launch.py
+[3.822s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a2m8_launch.py
+[3.822s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a3_launch.py
+[3.823s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_c1_launch.py
+[3.823s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_launch.py
+[3.824s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_tcp_launch.py
+[3.827s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s2_launch.py
+[3.829s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s2e_launch.py
+[3.829s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s3_launch.py
+[3.830s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_t1_launch.py
+[3.832s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a1_launch.py
+[3.832s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m12_launch.py
+[3.833s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m7_launch.py
+[3.833s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a2m8_launch.py
+[3.835s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a3_launch.py
+[3.837s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_c1_launch.py
+[3.838s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_launch.py
+[3.838s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_tcp_launch.py
+[3.838s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s2_launch.py
+[3.840s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s2e_launch.py
+[3.840s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s3_launch.py
+[3.842s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_t1_launch.py
+[3.844s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/rviz/rplidar_ros.rviz
+[3.845s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_node
+[3.846s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_composition
+[3.847s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_client
+[3.849s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/ament_index/resource_index/package_run_dependencies/rplidar_ros
+[3.850s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/ament_index/resource_index/parent_prefix_path/rplidar_ros
+[3.852s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.sh
+[3.853s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.dsv
+[3.854s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/environment/path.sh
+[3.855s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/environment/path.dsv
+[3.857s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/local_setup.bash
+[3.858s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/local_setup.sh
+[3.859s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/local_setup.zsh
+[3.861s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/local_setup.dsv
+[3.862s] -- Symlinking: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/package.dsv
+[3.900s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/ament_index/resource_index/packages/rplidar_ros
+[3.900s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.902s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.905s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig.cmake
+[3.907s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig-version.cmake
+[3.908s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/rplidar_ros/share/rplidar_ros/package.xml
+[3.919s] Invoked command in '/home/andeptrai/dev_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/andeptrai/dev_ws/build/rplidar_ros

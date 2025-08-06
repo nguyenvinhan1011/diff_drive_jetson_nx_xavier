@@ -1,0 +1,44 @@
+[0.116s] Invoking command in '/home/andeptrai/dev_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/andeptrai/dev_ws/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/serial
+[0.187s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.278s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.969s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.015s] -- Found ament_cmake_gtest: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gtest/cmake)
+[1.036s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[1.334s] -- Configuring done
+[1.386s] -- Generating done
+[1.429s] -- Build files have been written to: /home/andeptrai/dev_ws/build/serial
+[1.465s] Invoked command in '/home/andeptrai/dev_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/andeptrai/dev_ws/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/serial
+[1.477s] Invoking command in '/home/andeptrai/dev_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/andeptrai/dev_ws/build/serial -- -j4 -l4
+[1.693s] [ 14%] Built target gtest_main
+[1.697s] [ 28%] Built target gtest
+[1.741s] [ 57%] Built target serial
+[1.873s] [ 71%] Built target serial-test
+[1.878s] [ 85%] Built target serial_example
+[1.895s] [100%] Built target serial-test-timer
+[2.118s] Invoked command in '/home/andeptrai/dev_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/andeptrai/dev_ws/build/serial -- -j4 -l4
+[2.123s] Invoking command in '/home/andeptrai/dev_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/andeptrai/dev_ws/build/serial
+[2.166s] -- Install configuration: ""
+[2.167s] -- Execute custom install script
+[2.169s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/lib/libserial.a
+[2.171s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/include/serial/serial.h
+[2.172s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/include/serial/v8stdint.h
+[2.174s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/environment/library_path.sh
+[2.175s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/environment/library_path.dsv
+[2.176s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[2.177s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[2.179s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+[2.181s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+[2.182s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/environment/path.sh
+[2.183s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/environment/path.dsv
+[2.185s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/local_setup.bash
+[2.186s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/local_setup.sh
+[2.187s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/local_setup.zsh
+[2.188s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/local_setup.dsv
+[2.189s] -- Symlinking: /home/andeptrai/dev_ws/install/serial/share/serial/package.dsv
+[2.234s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/ament_index/resource_index/packages/serial
+[2.238s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.241s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[2.243s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/cmake/serialConfig.cmake
+[2.245s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+[2.249s] -- Up-to-date symlink: /home/andeptrai/dev_ws/install/serial/share/serial/package.xml
+[2.264s] Invoked command in '/home/andeptrai/dev_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/andeptrai/dev_ws/build/serial

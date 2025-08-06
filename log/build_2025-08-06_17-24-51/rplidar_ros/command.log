@@ -1,0 +1,6 @@
+Invoking command in '/home/andeptrai/dev_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/andeptrai/dev_ws/src/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/rplidar_ros
+Invoked command in '/home/andeptrai/dev_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/andeptrai/dev_ws/src/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/andeptrai/dev_ws/install/rplidar_ros
+Invoking command in '/home/andeptrai/dev_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/andeptrai/dev_ws/build/rplidar_ros -- -j4 -l4
+Invoked command in '/home/andeptrai/dev_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/andeptrai/dev_ws/build/rplidar_ros -- -j4 -l4
+Invoking command in '/home/andeptrai/dev_ws/build/rplidar_ros': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/andeptrai/dev_ws/build/rplidar_ros
+Invoked command in '/home/andeptrai/dev_ws/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/andeptrai/dev_ws/build/rplidar_ros
