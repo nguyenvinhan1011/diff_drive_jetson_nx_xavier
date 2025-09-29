@@ -1,1 +1,1 @@
-/home/andeptrai/dev_ws/build/rplidar_ros/ament_cmake_environment_hooks/local_setup.zsh
+/root/dev_ws/build/rplidar_ros/ament_cmake_environment_hooks/local_setup.zsh

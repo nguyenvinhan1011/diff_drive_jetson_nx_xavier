@@ -6,5 +6,5 @@ CXX_FLAGS = -fPIC
 
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/andeptrai/dev_ws/src/serial/include 
+CXX_INCLUDES = -I/root/dev_ws/src/serial/include 
 

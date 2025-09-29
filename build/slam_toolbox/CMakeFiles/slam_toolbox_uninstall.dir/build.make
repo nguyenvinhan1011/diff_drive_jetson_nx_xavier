@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/andeptrai/dev_ws/src/slam_toolbox
+CMAKE_SOURCE_DIR = /root/dev_ws/src/slam_toolbox
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/slam_toolbox
+CMAKE_BINARY_DIR = /root/dev_ws/build/slam_toolbox
 
 # Utility rule file for slam_toolbox_uninstall.
 
@@ -54,7 +54,7 @@ CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/slam_toolbox
 include CMakeFiles/slam_toolbox_uninstall.dir/progress.make
 
 CMakeFiles/slam_toolbox_uninstall:
-	/usr/bin/cmake -P /home/andeptrai/dev_ws/build/slam_toolbox/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /root/dev_ws/build/slam_toolbox/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 slam_toolbox_uninstall: CMakeFiles/slam_toolbox_uninstall
 slam_toolbox_uninstall: CMakeFiles/slam_toolbox_uninstall.dir/build.make
@@ -71,6 +71,6 @@ CMakeFiles/slam_toolbox_uninstall.dir/clean:
 .PHONY : CMakeFiles/slam_toolbox_uninstall.dir/clean
 
 CMakeFiles/slam_toolbox_uninstall.dir/depend:
-	cd /home/andeptrai/dev_ws/build/slam_toolbox && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/andeptrai/dev_ws/src/slam_toolbox /home/andeptrai/dev_ws/src/slam_toolbox /home/andeptrai/dev_ws/build/slam_toolbox /home/andeptrai/dev_ws/build/slam_toolbox /home/andeptrai/dev_ws/build/slam_toolbox/CMakeFiles/slam_toolbox_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /root/dev_ws/build/slam_toolbox && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /root/dev_ws/src/slam_toolbox /root/dev_ws/src/slam_toolbox /root/dev_ws/build/slam_toolbox /root/dev_ws/build/slam_toolbox /root/dev_ws/build/slam_toolbox/CMakeFiles/slam_toolbox_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/slam_toolbox_uninstall.dir/depend
 

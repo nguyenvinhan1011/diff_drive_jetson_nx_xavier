@@ -1,21 +1,21 @@
 Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
-Change Dir: /home/andeptrai/dev_ws/build/serial/CMakeFiles/CMakeTmp
+Change Dir: /root/dev_ws/build/serial/CMakeFiles/CMakeTmp
 
-Run Build Command(s):/usr/bin/make cmTC_e9783/fast && /usr/bin/make -f CMakeFiles/cmTC_e9783.dir/build.make CMakeFiles/cmTC_e9783.dir/build
-make[1]: Entering directory '/home/andeptrai/dev_ws/build/serial/CMakeFiles/CMakeTmp'
-Building C object CMakeFiles/cmTC_e9783.dir/src.c.o
-/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_e9783.dir/src.c.o   -c /home/andeptrai/dev_ws/build/serial/CMakeFiles/CMakeTmp/src.c
-Linking C executable cmTC_e9783
-/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e9783.dir/link.txt --verbose=1
-/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    CMakeFiles/cmTC_e9783.dir/src.c.o  -o cmTC_e9783 
-/usr/bin/ld: CMakeFiles/cmTC_e9783.dir/src.c.o: in function `main':
+Run Build Command(s):/usr/bin/make cmTC_5f297/fast && /usr/bin/make -f CMakeFiles/cmTC_5f297.dir/build.make CMakeFiles/cmTC_5f297.dir/build
+make[1]: Entering directory '/root/dev_ws/build/serial/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5f297.dir/src.c.o
+/usr/bin/cc   -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_5f297.dir/src.c.o   -c /root/dev_ws/build/serial/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_5f297
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5f297.dir/link.txt --verbose=1
+/usr/bin/cc  -DCMAKE_HAVE_LIBC_PTHREAD    CMakeFiles/cmTC_5f297.dir/src.c.o  -o cmTC_5f297 
+/usr/bin/ld: CMakeFiles/cmTC_5f297.dir/src.c.o: in function `main':
 src.c:(.text+0x48): undefined reference to `pthread_create'
 /usr/bin/ld: src.c:(.text+0x50): undefined reference to `pthread_detach'
 /usr/bin/ld: src.c:(.text+0x5c): undefined reference to `pthread_join'
 collect2: error: ld returned 1 exit status
-make[1]: *** [CMakeFiles/cmTC_e9783.dir/build.make:87: cmTC_e9783] Error 1
-make[1]: Leaving directory '/home/andeptrai/dev_ws/build/serial/CMakeFiles/CMakeTmp'
-make: *** [Makefile:121: cmTC_e9783/fast] Error 2
+make[1]: *** [CMakeFiles/cmTC_5f297.dir/build.make:87: cmTC_5f297] Error 1
+make[1]: Leaving directory '/root/dev_ws/build/serial/CMakeFiles/CMakeTmp'
+make: *** [Makefile:121: cmTC_5f297/fast] Error 2
 
 
 Source file was:

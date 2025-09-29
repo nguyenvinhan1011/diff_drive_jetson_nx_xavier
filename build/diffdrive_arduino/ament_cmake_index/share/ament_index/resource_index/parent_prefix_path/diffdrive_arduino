@@ -1,1 +1,1 @@
-/home/andeptrai/dev_ws/install/serial:/opt/ros/foxy
+/root/dev_ws/install/twist_mux:/root/dev_ws/install/slam_toolbox:/root/dev_ws/install/diffdrive_arduino:/root/dev_ws/install/serial:/root/dev_ws/install/imu_tools:/root/dev_ws/install/rviz_imu_plugin:/root/dev_ws/install/rplidar_ros:/root/dev_ws/install/my_robot_localization:/root/dev_ws/install/mpu6050driver:/root/dev_ws/install/imu_listener:/root/dev_ws/install/imu_filter_madgwick:/root/dev_ws/install/imu_complementary_filter:/root/dev_ws/install/articubot_one:/opt/ros/foxy

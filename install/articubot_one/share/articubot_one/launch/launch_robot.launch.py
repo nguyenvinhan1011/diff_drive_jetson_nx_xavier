@@ -1,1 +1,1 @@
-/home/andeptrai/dev_ws/src/articubot_one/launch/launch_robot.launch.py
+/root/dev_ws/src/articubot_one/launch/launch_robot.launch.py

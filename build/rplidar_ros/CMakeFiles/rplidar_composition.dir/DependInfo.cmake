@@ -4,23 +4,23 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/net_serial.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/net_socket.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/arch/linux/timer.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/timer.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/dataunpacker.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/hal/thread.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/hal/thread.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/rplidar_driver.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_async_transceiver.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/sl_crc.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_crc.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_lidar_driver.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_lidarprotocol_codec.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/sl_serial_channel.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_serial_channel.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_tcp_channel.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_udp_channel.cpp.o"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/src/rplidar_node.cpp" "/home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/src/rplidar_node.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/arch/linux/net_serial.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/net_serial.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/arch/linux/net_socket.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/net_socket.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/arch/linux/timer.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/timer.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/dataunpacker.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/hal/thread.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/hal/thread.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/rplidar_driver.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/rplidar_driver.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/sl_async_transceiver.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_async_transceiver.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/sl_crc.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_crc.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/sl_lidar_driver.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_lidar_driver.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_lidarprotocol_codec.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/sl_serial_channel.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_serial_channel.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/sl_tcp_channel.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_tcp_channel.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/sdk/src/sl_udp_channel.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/sdk/src/sl_udp_channel.cpp.o"
+  "/root/dev_ws/src/rplidar_ros/src/rplidar_node.cpp" "/root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_composition.dir/src/rplidar_node.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 
@@ -33,8 +33,8 @@ set(CMAKE_TARGET_DEFINITIONS_CXX
 
 # The include file search paths:
 set(CMAKE_CXX_TARGET_INCLUDE_PATH
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/include"
-  "/home/andeptrai/dev_ws/src/rplidar_ros/sdk/src"
+  "/root/dev_ws/src/rplidar_ros/sdk/include"
+  "/root/dev_ws/src/rplidar_ros/sdk/src"
   "/opt/ros/foxy/include"
   )
 

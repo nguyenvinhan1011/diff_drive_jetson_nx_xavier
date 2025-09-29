@@ -4,18 +4,18 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/andeptrai/dev_ws/src/serial/examples/serial_example.cc" "/home/andeptrai/dev_ws/build/serial/CMakeFiles/serial_example.dir/examples/serial_example.cc.o"
+  "/root/dev_ws/src/serial/examples/serial_example.cc" "/root/dev_ws/build/serial/CMakeFiles/serial_example.dir/examples/serial_example.cc.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 
 # The include file search paths:
 set(CMAKE_CXX_TARGET_INCLUDE_PATH
-  "/home/andeptrai/dev_ws/src/serial/include"
+  "/root/dev_ws/src/serial/include"
   )
 
 # Targets to which this target links.
 set(CMAKE_TARGET_LINKED_INFO_FILES
-  "/home/andeptrai/dev_ws/build/serial/CMakeFiles/serial.dir/DependInfo.cmake"
+  "/root/dev_ws/build/serial/CMakeFiles/serial.dir/DependInfo.cmake"
   )
 
 # Fortran module output directory.

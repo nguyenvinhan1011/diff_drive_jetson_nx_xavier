@@ -1,1 +1,1 @@
-/opt/ros/foxy
+/root/dev_ws/install/twist_mux:/root/dev_ws/install/slam_toolbox:/root/dev_ws/install/diffdrive_arduino:/root/dev_ws/install/serial:/root/dev_ws/install/rplidar_ros:/root/dev_ws/install/imu_serial_publisher:/root/dev_ws/install/articubot_one:/opt/ros/foxy

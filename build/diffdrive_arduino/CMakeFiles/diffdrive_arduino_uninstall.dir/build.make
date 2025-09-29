@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/andeptrai/dev_ws/src/diffdrive_arduino
+CMAKE_SOURCE_DIR = /root/dev_ws/src/diffdrive_arduino
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/diffdrive_arduino
+CMAKE_BINARY_DIR = /root/dev_ws/build/diffdrive_arduino
 
 # Utility rule file for diffdrive_arduino_uninstall.
 
@@ -54,7 +54,7 @@ CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/diffdrive_arduino
 include CMakeFiles/diffdrive_arduino_uninstall.dir/progress.make
 
 CMakeFiles/diffdrive_arduino_uninstall:
-	/usr/bin/cmake -P /home/andeptrai/dev_ws/build/diffdrive_arduino/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /root/dev_ws/build/diffdrive_arduino/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 diffdrive_arduino_uninstall: CMakeFiles/diffdrive_arduino_uninstall
 diffdrive_arduino_uninstall: CMakeFiles/diffdrive_arduino_uninstall.dir/build.make
@@ -71,6 +71,6 @@ CMakeFiles/diffdrive_arduino_uninstall.dir/clean:
 .PHONY : CMakeFiles/diffdrive_arduino_uninstall.dir/clean
 
 CMakeFiles/diffdrive_arduino_uninstall.dir/depend:
-	cd /home/andeptrai/dev_ws/build/diffdrive_arduino && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/andeptrai/dev_ws/src/diffdrive_arduino /home/andeptrai/dev_ws/src/diffdrive_arduino /home/andeptrai/dev_ws/build/diffdrive_arduino /home/andeptrai/dev_ws/build/diffdrive_arduino /home/andeptrai/dev_ws/build/diffdrive_arduino/CMakeFiles/diffdrive_arduino_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /root/dev_ws/build/diffdrive_arduino && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /root/dev_ws/src/diffdrive_arduino /root/dev_ws/src/diffdrive_arduino /root/dev_ws/build/diffdrive_arduino /root/dev_ws/build/diffdrive_arduino /root/dev_ws/build/diffdrive_arduino/CMakeFiles/diffdrive_arduino_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/diffdrive_arduino_uninstall.dir/depend
 

@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/andeptrai/dev_ws/src/rplidar_ros
+CMAKE_SOURCE_DIR = /root/dev_ws/src/rplidar_ros
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/rplidar_ros
+CMAKE_BINARY_DIR = /root/dev_ws/build/rplidar_ros
 
 # Utility rule file for rplidar_ros_uninstall.
 
@@ -54,7 +54,7 @@ CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/rplidar_ros
 include CMakeFiles/rplidar_ros_uninstall.dir/progress.make
 
 CMakeFiles/rplidar_ros_uninstall:
-	/usr/bin/cmake -P /home/andeptrai/dev_ws/build/rplidar_ros/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /root/dev_ws/build/rplidar_ros/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 rplidar_ros_uninstall: CMakeFiles/rplidar_ros_uninstall
 rplidar_ros_uninstall: CMakeFiles/rplidar_ros_uninstall.dir/build.make
@@ -71,6 +71,6 @@ CMakeFiles/rplidar_ros_uninstall.dir/clean:
 .PHONY : CMakeFiles/rplidar_ros_uninstall.dir/clean
 
 CMakeFiles/rplidar_ros_uninstall.dir/depend:
-	cd /home/andeptrai/dev_ws/build/rplidar_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/andeptrai/dev_ws/src/rplidar_ros /home/andeptrai/dev_ws/src/rplidar_ros /home/andeptrai/dev_ws/build/rplidar_ros /home/andeptrai/dev_ws/build/rplidar_ros /home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_ros_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /root/dev_ws/build/rplidar_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /root/dev_ws/src/rplidar_ros /root/dev_ws/src/rplidar_ros /root/dev_ws/build/rplidar_ros /root/dev_ws/build/rplidar_ros /root/dev_ws/build/rplidar_ros/CMakeFiles/rplidar_ros_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/rplidar_ros_uninstall.dir/depend
 

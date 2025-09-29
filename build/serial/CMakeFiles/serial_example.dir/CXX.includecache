@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/andeptrai/dev_ws/src/serial/examples/serial_example.cc
+/root/dev_ws/src/serial/examples/serial_example.cc
 string
 -
 iostream
@@ -18,9 +18,9 @@ windows.h
 unistd.h
 -
 serial/serial.h
-/home/andeptrai/dev_ws/src/serial/examples/serial/serial.h
+/root/dev_ws/src/serial/examples/serial/serial.h
 
-/home/andeptrai/dev_ws/src/serial/include/serial/serial.h
+/root/dev_ws/src/serial/include/serial/serial.h
 limits
 -
 vector
@@ -38,7 +38,7 @@ stdexcept
 serial/v8stdint.h
 -
 
-/home/andeptrai/dev_ws/src/serial/include/serial/v8stdint.h
+/root/dev_ws/src/serial/include/serial/v8stdint.h
 stddef.h
 -
 stdio.h

@@ -4,9 +4,9 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/andeptrai/dev_ws/src/diffdrive_arduino/src/arduino_comms.cpp" "/home/andeptrai/dev_ws/build/diffdrive_arduino/CMakeFiles/diffdrive_arduino.dir/src/arduino_comms.cpp.o"
-  "/home/andeptrai/dev_ws/src/diffdrive_arduino/src/diffdrive_arduino.cpp" "/home/andeptrai/dev_ws/build/diffdrive_arduino/CMakeFiles/diffdrive_arduino.dir/src/diffdrive_arduino.cpp.o"
-  "/home/andeptrai/dev_ws/src/diffdrive_arduino/src/wheel.cpp" "/home/andeptrai/dev_ws/build/diffdrive_arduino/CMakeFiles/diffdrive_arduino.dir/src/wheel.cpp.o"
+  "/root/dev_ws/src/diffdrive_arduino/src/arduino_comms.cpp" "/root/dev_ws/build/diffdrive_arduino/CMakeFiles/diffdrive_arduino.dir/src/arduino_comms.cpp.o"
+  "/root/dev_ws/src/diffdrive_arduino/src/diffdrive_arduino.cpp" "/root/dev_ws/build/diffdrive_arduino/CMakeFiles/diffdrive_arduino.dir/src/diffdrive_arduino.cpp.o"
+  "/root/dev_ws/src/diffdrive_arduino/src/wheel.cpp" "/root/dev_ws/build/diffdrive_arduino/CMakeFiles/diffdrive_arduino.dir/src/wheel.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 
@@ -20,8 +20,8 @@ set(CMAKE_TARGET_DEFINITIONS_CXX
 
 # The include file search paths:
 set(CMAKE_CXX_TARGET_INCLUDE_PATH
-  "/home/andeptrai/dev_ws/src/diffdrive_arduino/include"
-  "/home/andeptrai/dev_ws/install/serial/include"
+  "/root/dev_ws/src/diffdrive_arduino/include"
+  "/root/dev_ws/install/serial/include"
   "/opt/ros/foxy/include"
   )
 

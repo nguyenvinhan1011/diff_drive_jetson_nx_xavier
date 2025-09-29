@@ -1,6 +1,6 @@
 # CMake generated Testfile for 
-# Source directory: /home/andeptrai/dev_ws/src/slam_toolbox
-# Build directory: /home/andeptrai/dev_ws/build/slam_toolbox
+# Source directory: /root/dev_ws/src/slam_toolbox
+# Build directory: /root/dev_ws/build/slam_toolbox
 # 
 # This file includes the relevant testing commands required for 
 # testing this directory and lists subdirectories to be tested as well.

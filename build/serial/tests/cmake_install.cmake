@@ -1,8 +1,8 @@
-# Install script for directory: /home/andeptrai/dev_ws/src/serial/tests
+# Install script for directory: /root/dev_ws/src/serial/tests
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/andeptrai/dev_ws/install/serial")
+  set(CMAKE_INSTALL_PREFIX "/root/dev_ws/install/serial")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -39,7 +39,7 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/andeptrai/dev_ws/build/serial/gtest/cmake_install.cmake")
+  include("/root/dev_ws/build/serial/gtest/cmake_install.cmake")
 
 endif()
 

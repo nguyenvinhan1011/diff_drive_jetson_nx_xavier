@@ -1,1 +1,1 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/andeptrai/dev_ws/build/diffdrive_arduino/libdiffdrive_arduino.so" "/home/andeptrai/dev_ws/build/diffdrive_arduino/libfake_robot.so" "TARGETS" "diffdrive_arduino" "fake_robot" "DESTINATION" "lib")
+ament_cmake_symlink_install_targets("TARGET_FILES" "/root/dev_ws/build/diffdrive_arduino/libdiffdrive_arduino.so" "/root/dev_ws/build/diffdrive_arduino/libfake_robot.so" "TARGETS" "diffdrive_arduino" "fake_robot" "DESTINATION" "lib")

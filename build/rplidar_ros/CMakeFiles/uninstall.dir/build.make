@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/andeptrai/dev_ws/src/rplidar_ros
+CMAKE_SOURCE_DIR = /root/dev_ws/src/rplidar_ros
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/rplidar_ros
+CMAKE_BINARY_DIR = /root/dev_ws/build/rplidar_ros
 
 # Utility rule file for uninstall.
 
@@ -67,6 +67,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/andeptrai/dev_ws/build/rplidar_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/andeptrai/dev_ws/src/rplidar_ros /home/andeptrai/dev_ws/src/rplidar_ros /home/andeptrai/dev_ws/build/rplidar_ros /home/andeptrai/dev_ws/build/rplidar_ros /home/andeptrai/dev_ws/build/rplidar_ros/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /root/dev_ws/build/rplidar_ros && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /root/dev_ws/src/rplidar_ros /root/dev_ws/src/rplidar_ros /root/dev_ws/build/rplidar_ros /root/dev_ws/build/rplidar_ros /root/dev_ws/build/rplidar_ros/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/uninstall.dir/depend
 

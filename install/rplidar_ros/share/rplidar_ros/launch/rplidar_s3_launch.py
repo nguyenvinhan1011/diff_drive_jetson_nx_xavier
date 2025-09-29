@@ -1,1 +1,1 @@
-/home/andeptrai/dev_ws/src/rplidar_ros/launch/rplidar_s3_launch.py
+/root/dev_ws/src/rplidar_ros/launch/rplidar_s3_launch.py

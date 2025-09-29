@@ -1,1 +1,1 @@
-/home/andeptrai/dev_ws/build/slam_toolbox/lib/karto_sdk/ament_cmake_export_libraries/ament_cmake_export_libraries-extras.cmake
+/root/dev_ws/build/slam_toolbox/lib/karto_sdk/ament_cmake_export_libraries/ament_cmake_export_libraries-extras.cmake

@@ -1,8 +1,8 @@
-# Install script for directory: /home/andeptrai/dev_ws/src/slam_toolbox/lib/karto_sdk
+# Install script for directory: /root/dev_ws/src/slam_toolbox/lib/karto_sdk
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/andeptrai/dev_ws/install/slam_toolbox")
+  set(CMAKE_INSTALL_PREFIX "/root/dev_ws/install/slam_toolbox")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

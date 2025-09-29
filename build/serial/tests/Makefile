@@ -48,10 +48,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/andeptrai/dev_ws/src/serial
+CMAKE_SOURCE_DIR = /root/dev_ws/src/serial
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/serial
+CMAKE_BINARY_DIR = /root/dev_ws/build/serial
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -137,14 +137,14 @@ install/local/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /home/andeptrai/dev_ws/build/serial && $(CMAKE_COMMAND) -E cmake_progress_start /home/andeptrai/dev_ws/build/serial/CMakeFiles /home/andeptrai/dev_ws/build/serial/tests/CMakeFiles/progress.marks
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/andeptrai/dev_ws/build/serial/CMakeFiles 0
+	cd /root/dev_ws/build/serial && $(CMAKE_COMMAND) -E cmake_progress_start /root/dev_ws/build/serial/CMakeFiles /root/dev_ws/build/serial/tests/CMakeFiles/progress.marks
+	cd /root/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /root/dev_ws/build/serial/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/clean
+	cd /root/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/clean
 .PHONY : clean
 
 # The main clean target
@@ -154,22 +154,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/preinstall
+	cd /root/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/preinstall
+	cd /root/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/andeptrai/dev_ws/build/serial && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /root/dev_ws/build/serial && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 tests/CMakeFiles/serial-test-timer.dir/rule:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/CMakeFiles/serial-test-timer.dir/rule
+	cd /root/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/CMakeFiles/serial-test-timer.dir/rule
 .PHONY : tests/CMakeFiles/serial-test-timer.dir/rule
 
 # Convenience name for target.
@@ -179,12 +179,12 @@ serial-test-timer: tests/CMakeFiles/serial-test-timer.dir/rule
 
 # fast build rule for target.
 serial-test-timer/fast:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test-timer.dir/build.make tests/CMakeFiles/serial-test-timer.dir/build
+	cd /root/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test-timer.dir/build.make tests/CMakeFiles/serial-test-timer.dir/build
 .PHONY : serial-test-timer/fast
 
 # Convenience name for target.
 tests/CMakeFiles/serial-test.dir/rule:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/CMakeFiles/serial-test.dir/rule
+	cd /root/dev_ws/build/serial && $(MAKE) -f CMakeFiles/Makefile2 tests/CMakeFiles/serial-test.dir/rule
 .PHONY : tests/CMakeFiles/serial-test.dir/rule
 
 # Convenience name for target.
@@ -194,7 +194,7 @@ serial-test: tests/CMakeFiles/serial-test.dir/rule
 
 # fast build rule for target.
 serial-test/fast:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test.dir/build.make tests/CMakeFiles/serial-test.dir/build
+	cd /root/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test.dir/build.make tests/CMakeFiles/serial-test.dir/build
 .PHONY : serial-test/fast
 
 unit/unix_timer_tests.o: unit/unix_timer_tests.cc.o
@@ -203,7 +203,7 @@ unit/unix_timer_tests.o: unit/unix_timer_tests.cc.o
 
 # target to build an object file
 unit/unix_timer_tests.cc.o:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test-timer.dir/build.make tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.o
+	cd /root/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test-timer.dir/build.make tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.o
 .PHONY : unit/unix_timer_tests.cc.o
 
 unit/unix_timer_tests.i: unit/unix_timer_tests.cc.i
@@ -212,7 +212,7 @@ unit/unix_timer_tests.i: unit/unix_timer_tests.cc.i
 
 # target to preprocess a source file
 unit/unix_timer_tests.cc.i:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test-timer.dir/build.make tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.i
+	cd /root/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test-timer.dir/build.make tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.i
 .PHONY : unit/unix_timer_tests.cc.i
 
 unit/unix_timer_tests.s: unit/unix_timer_tests.cc.s
@@ -221,7 +221,7 @@ unit/unix_timer_tests.s: unit/unix_timer_tests.cc.s
 
 # target to generate assembly for a file
 unit/unix_timer_tests.cc.s:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test-timer.dir/build.make tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.s
+	cd /root/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test-timer.dir/build.make tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.s
 .PHONY : unit/unix_timer_tests.cc.s
 
 unix_serial_tests.o: unix_serial_tests.cc.o
@@ -230,7 +230,7 @@ unix_serial_tests.o: unix_serial_tests.cc.o
 
 # target to build an object file
 unix_serial_tests.cc.o:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test.dir/build.make tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.o
+	cd /root/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test.dir/build.make tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.o
 .PHONY : unix_serial_tests.cc.o
 
 unix_serial_tests.i: unix_serial_tests.cc.i
@@ -239,7 +239,7 @@ unix_serial_tests.i: unix_serial_tests.cc.i
 
 # target to preprocess a source file
 unix_serial_tests.cc.i:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test.dir/build.make tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.i
+	cd /root/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test.dir/build.make tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.i
 .PHONY : unix_serial_tests.cc.i
 
 unix_serial_tests.s: unix_serial_tests.cc.s
@@ -248,7 +248,7 @@ unix_serial_tests.s: unix_serial_tests.cc.s
 
 # target to generate assembly for a file
 unix_serial_tests.cc.s:
-	cd /home/andeptrai/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test.dir/build.make tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.s
+	cd /root/dev_ws/build/serial && $(MAKE) -f tests/CMakeFiles/serial-test.dir/build.make tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.s
 .PHONY : unix_serial_tests.cc.s
 
 # Help Target
@@ -283,6 +283,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/andeptrai/dev_ws/build/serial && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /root/dev_ws/build/serial && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

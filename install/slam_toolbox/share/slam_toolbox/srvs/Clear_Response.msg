@@ -1,1 +1,1 @@
-/home/andeptrai/dev_ws/build/slam_toolbox/rosidl_cmake/srvs/Clear_Response.msg
+/root/dev_ws/build/slam_toolbox/rosidl_cmake/srvs/Clear_Response.msg

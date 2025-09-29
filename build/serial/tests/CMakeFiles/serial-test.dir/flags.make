@@ -6,5 +6,5 @@ CXX_FLAGS =   -pthread
 
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/opt/ros/foxy/src/gtest_vendor/include -I/home/andeptrai/dev_ws/src/serial/include 
+CXX_INCLUDES = -I/opt/ros/foxy/src/gtest_vendor/include -I/root/dev_ws/src/serial/include 
 

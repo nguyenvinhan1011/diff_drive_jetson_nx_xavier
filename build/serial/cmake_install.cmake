@@ -1,8 +1,8 @@
-# Install script for directory: /home/andeptrai/dev_ws/src/serial
+# Install script for directory: /root/dev_ws/src/serial
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/andeptrai/dev_ws/install/serial")
+  set(CMAKE_INSTALL_PREFIX "/root/dev_ws/install/serial")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -38,12 +38,12 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/home/andeptrai/dev_ws/build/serial/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake")
+  include("/root/dev_ws/build/serial/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/andeptrai/dev_ws/build/serial/tests/cmake_install.cmake")
+  include("/root/dev_ws/build/serial/tests/cmake_install.cmake")
 
 endif()
 
@@ -55,5 +55,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/andeptrai/dev_ws/build/serial/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/root/dev_ws/build/serial/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

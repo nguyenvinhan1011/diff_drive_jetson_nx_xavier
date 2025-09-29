@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/andeptrai/dev_ws/src/slam_toolbox
+CMAKE_SOURCE_DIR = /root/dev_ws/src/slam_toolbox
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/andeptrai/dev_ws/build/slam_toolbox
+CMAKE_BINARY_DIR = /root/dev_ws/build/slam_toolbox
 
 # Include any dependencies generated for this target.
 include CMakeFiles/ceres_solver_plugin.dir/depend.make
@@ -58,17 +58,17 @@ include CMakeFiles/ceres_solver_plugin.dir/progress.make
 include CMakeFiles/ceres_solver_plugin.dir/flags.make
 
 CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o: CMakeFiles/ceres_solver_plugin.dir/flags.make
-CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o: /home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/andeptrai/dev_ws/build/slam_toolbox/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o"
-	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o -c /home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp
+CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o: /root/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/root/dev_ws/build/slam_toolbox/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o"
+	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.o -c /root/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp
 
 CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp > CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /root/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp > CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.i
 
 CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andeptrai/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp -o CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /root/dev_ws/src/slam_toolbox/solvers/ceres_solver.cpp -o CMakeFiles/ceres_solver_plugin.dir/solvers/ceres_solver.cpp.s
 
 # Object files for target ceres_solver_plugin
 ceres_solver_plugin_OBJECTS = \
@@ -95,7 +95,7 @@ libceres_solver_plugin.so: /opt/ros/foxy/lib/libsensor_msgs__rosidl_typesupport_
 libceres_solver_plugin.so: /opt/ros/foxy/lib/libtf2.so
 libceres_solver_plugin.so: /opt/ros/foxy/lib/libtf2_ros.so
 libceres_solver_plugin.so: /opt/ros/foxy/lib/libstatic_transform_broadcaster_node.so
-libceres_solver_plugin.so: /usr/local/lib/libceres.a
+libceres_solver_plugin.so: /usr/lib/libceres.so.1.14.0
 libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libboost_system.so.1.71.0
 libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libboost_serialization.so.1.71.0
 libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libboost_filesystem.so.1.71.0
@@ -177,18 +177,6 @@ libceres_solver_plugin.so: /opt/ros/foxy/lib/libsensor_msgs__rosidl_typesupport_
 libceres_solver_plugin.so: /opt/ros/foxy/lib/libsensor_msgs__rosidl_typesupport_cpp.so
 libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libglog.so
 libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libgflags.so.2.2.2
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libspqr.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libcholmod.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libamd.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libcamd.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libccolamd.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libcolamd.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libsuitesparseconfig.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libtbb.so.2
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libcxsparse.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/liblapack.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libf77blas.so
-libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libatlas.so
 libceres_solver_plugin.so: /usr/lib/aarch64-linux-gnu/libboost_atomic.so.1.71.0
 libceres_solver_plugin.so: /opt/ros/foxy/lib/librclcpp.so
 libceres_solver_plugin.so: /opt/ros/foxy/lib/liblibstatistics_collector.so
@@ -259,7 +247,7 @@ libceres_solver_plugin.so: /opt/ros/foxy/lib/librosidl_runtime_c.so
 libceres_solver_plugin.so: /opt/ros/foxy/lib/librcpputils.so
 libceres_solver_plugin.so: /opt/ros/foxy/lib/librcutils.so
 libceres_solver_plugin.so: CMakeFiles/ceres_solver_plugin.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/andeptrai/dev_ws/build/slam_toolbox/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libceres_solver_plugin.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/root/dev_ws/build/slam_toolbox/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libceres_solver_plugin.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ceres_solver_plugin.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -272,6 +260,6 @@ CMakeFiles/ceres_solver_plugin.dir/clean:
 .PHONY : CMakeFiles/ceres_solver_plugin.dir/clean
 
 CMakeFiles/ceres_solver_plugin.dir/depend:
-	cd /home/andeptrai/dev_ws/build/slam_toolbox && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/andeptrai/dev_ws/src/slam_toolbox /home/andeptrai/dev_ws/src/slam_toolbox /home/andeptrai/dev_ws/build/slam_toolbox /home/andeptrai/dev_ws/build/slam_toolbox /home/andeptrai/dev_ws/build/slam_toolbox/CMakeFiles/ceres_solver_plugin.dir/DependInfo.cmake --color=$(COLOR)
+	cd /root/dev_ws/build/slam_toolbox && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /root/dev_ws/src/slam_toolbox /root/dev_ws/src/slam_toolbox /root/dev_ws/build/slam_toolbox /root/dev_ws/build/slam_toolbox /root/dev_ws/build/slam_toolbox/CMakeFiles/ceres_solver_plugin.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/ceres_solver_plugin.dir/depend
 

@@ -9,6 +9,7 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import Command
 from launch.actions import RegisterEventHandler
 from launch.event_handlers import OnProcessStart
+from launch.substitutions import LaunchConfiguration
 
 from launch_ros.actions import Node
 
@@ -29,10 +30,16 @@ def generate_launch_description():
                 )]), launch_arguments={'use_sim_time': 'false', 'use_ros2_control': 'true'}.items()
     )
 
-    
-
-
-    robot_description = Command(['ros2 param get --hide-type /robot_state_publisher robot_description'])
+    # robot_description = Command(['ros2 param get --hide-type /robot_state_publisher robot_description'])
+    robot_description = Command([
+        'xacro ',
+        os.path.join(
+            get_package_share_directory(package_name),
+            'description',
+            'robot.urdf.xacro'
+        ),
+        ' use_ros2_control:=true'
+    ])
 
     controller_params_file = os.path.join(get_package_share_directory(package_name),'config','my_controllers.yaml')
 
@@ -86,23 +93,51 @@ def generate_launch_description():
     #     )
     # )
     #
-    # Replace the diff_drive_spawner in the final return with delayed_diff_drive_spawner
-
-    #     rplidar_launch = IncludeLaunchDescription(
-    #     PythonLaunchDescriptionSource([
-    #         os.path.join(
-    #             get_package_share_directory('rplidar_ros'),
-    #             'launch',
-    #             'rplidar_a2m12_launch.py'
-    #         )
-    #     ])
-    # )
+    # Replace the diff_drive_spawner in the final retubase_linkrn with delayed_diff_drive_spawner
 
     rplidar_launch = IncludeLaunchDescription(
             PythonLaunchDescriptionSource([os.path.join(
                 get_package_share_directory(rplidar_package_name),'launch','rplidar_a2m12_launch.py'
             )])
     )
+
+    delayed_rplidar = TimerAction(period=5.0, actions=[rplidar_launch])
+
+    # twist_mux_params = os.path.join(get_package_share_directory(package_name),'config','twist_mux.yaml') /home/andeptrai/dev_ws/src/twist_mux/config/twist_mux.yaml
+    twist_mux_params = os.path.join(
+        get_package_share_directory('articubot_one'),
+        'config',
+        'twist_mux.yaml'
+    )
+
+    twist_mux = Node(
+            package="twist_mux",
+            executable="twist_mux",
+            parameters=[twist_mux_params],
+            remappings=[('/cmd_vel_out','/diff_cont/cmd_vel_unstamped')]
+        )
+
+    imu_serial_node = Node(
+            package='imu_serial_publisher',
+            executable='imu_serial_node',
+            name='imu_serial_node',
+            output='screen',
+            parameters=[{'port': '/dev/ttyACM1', 'baudrate': 115200}]
+        )
+
+    pkg_share = get_package_share_directory(package_name)
+
+    ekf_node = Node(
+            package='robot_localization',
+            executable='ekf_node',
+            name='ekf_node',
+            output='screen',
+            parameters=[
+                os.path.join(pkg_share, 'config', 'ekf.yaml'),
+                {'use_sim_time': LaunchConfiguration('use_sim_time')}
+            ]
+        )
+
 
 
 
@@ -112,5 +147,8 @@ def generate_launch_description():
         delayed_controller_manager,
         delayed_diff_drive_spawner,
         delayed_joint_broad_spawner,
-        rplidar_launch
+        delayed_rplidar,
+        twist_mux,
+        ekf_node,
+        imu_serial_node
     ])

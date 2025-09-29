@@ -4,14 +4,14 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/opt/ros/foxy/src/gtest_vendor/src/gtest_main.cc" "/home/andeptrai/dev_ws/build/serial/gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+  "/opt/ros/foxy/src/gtest_vendor/src/gtest_main.cc" "/root/dev_ws/build/serial/gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 
 # The include file search paths:
 set(CMAKE_CXX_TARGET_INCLUDE_PATH
   "/opt/ros/foxy/src/gtest_vendor/include"
-  "/home/andeptrai/dev_ws/src/serial/include"
+  "/root/dev_ws/src/serial/include"
   "/opt/ros/foxy/src/gtest_vendor/."
   )
 

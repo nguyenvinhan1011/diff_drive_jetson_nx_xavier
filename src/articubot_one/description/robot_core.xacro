@@ -19,29 +19,21 @@
     <xacro:property name="caster_wheel_offset_x" value="0.075"/>
     <xacro:property name="caster_wheel_offset_z" value="${wheel_offset_z - wheel_radius + caster_wheel_radius}"/> -->
 
-    <!-- Kích thước khung thực tế -->
-    <xacro:property name="chassis_length" value="0.20"/>       <!-- 200mm -->
-    <xacro:property name="chassis_width"  value="0.15"/>        <!-- 150mm -->
-    <xacro:property name="chassis_height" value="0.138"/>       <!-- 3mm -->
-    <xacro:property name="chassis_mass"   value="1.0"/>         <!-- giữ nguyên -->
-
-    <!-- Bánh xe -->
-    <xacro:property name="wheel_radius"    value="0.033"/>      <!-- giữ nguyên -->
-    <xacro:property name="wheel_thickness" value="0.026"/>      <!-- giữ nguyên -->
-    <xacro:property name="wheel_mass"      value="0.05"/>       <!-- giữ nguyên -->
-
-    <!-- Khoảng cách giữa 2 bánh là 0.21 => offset từ trục giữa ra 2 bên là 0.105 -->
-    <xacro:property name="wheel_offset_y" value="0.105"/>       <!-- wheel_separation / 2 -->
-
-    <!-- Đặt bánh về phía sau 1 chút, ví dụ 6cm từ tâm robot -->
-    <xacro:property name="wheel_offset_x" value="0.06"/>
-
-    <!-- Bánh tiếp đất (caster) nằm phía trước, ngược với bánh chính -->
+    <xacro:property name="chassis_length" value="0.25"/>       
+    <xacro:property name="chassis_width"  value="0.25"/>        
+    <xacro:property name="chassis_height" value="0.129"/>       
+    <xacro:property name="chassis_mass"   value="1.0"/>         
+    <xacro:property name="wheel_radius"    value="0.033"/>      
+    <xacro:property name="wheel_thickness" value="0.026"/>      
+    <xacro:property name="wheel_mass"      value="0.05"/>
+    <xacro:property name="wheel_offset_x" value="0.065"/>      
+    <xacro:property name="wheel_offset_y" value="0.154"/>       
+    <xacro:property name="wheel_offset_z" value="0.01"/>
     <xacro:property name="caster_wheel_radius"    value="0.01"/>
     <xacro:property name="caster_wheel_mass"      value="0.01"/>
-    <xacro:property name="caster_wheel_offset_x"  value="-0.06"/>
-    <xacro:property name="wheel_offset_z"         value="0.01"/>
+    <xacro:property name="caster_wheel_offset_x"  value="0.21"/>
     <xacro:property name="caster_wheel_offset_z"  value="${wheel_offset_z - wheel_radius + caster_wheel_radius}"/>
+
 
 
     <material name="white">
@@ -70,7 +62,6 @@
 
     </link>
 
-
     <!-- BASE_FOOTPRINT LINK -->
 
     <joint name="base_footprint_joint" type="fixed">
@@ -80,6 +71,35 @@
     </joint>
 
     <link name="base_footprint">
+    </link>
+
+
+
+    <!-- IMU joint -->
+    <joint name="imu_joint" type="fixed">
+        <parent link="base_link"/> 
+        <child link="imu_link"/>
+        <origin xyz="0 0 ${chassis_height + 0.02}" rpy="0 0 0"/>
+    </joint>
+
+    <!-- IMU link -->
+    <link name="imu_link">
+        <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+            <box size="0.02 0.02 0.01"/>
+        </geometry>
+        <material name="red"/>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <box size="0.02 0.02 0.01"/>
+            </geometry>
+        </collision>
+        <xacro:inertial_box mass="0.01" x="0.02" y="0.02" z="0.01">
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+        </xacro:inertial_box>
     </link>
 
 

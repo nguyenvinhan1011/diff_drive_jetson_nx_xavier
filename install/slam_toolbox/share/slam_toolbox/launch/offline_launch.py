@@ -1,1 +1,1 @@
-/home/andeptrai/dev_ws/src/slam_toolbox/launch/offline_launch.py
+/root/dev_ws/src/slam_toolbox/launch/offline_launch.py

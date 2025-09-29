@@ -6,5 +6,5 @@ CXX_FLAGS = -fPIC   -Wall -Wextra -std=gnu++14
 
 CXX_DEFINES = -DDEFAULT_RMW_IMPLEMENTATION=rmw_fastrtps_cpp -DRCUTILS_ENABLE_FAULT_INJECTION -DSPDLOG_COMPILED_LIB -Ddiffdrive_arduino_EXPORTS
 
-CXX_INCLUDES = -I/home/andeptrai/dev_ws/src/diffdrive_arduino/include -I/home/andeptrai/dev_ws/install/serial/include -isystem /opt/ros/foxy/include 
+CXX_INCLUDES = -I/root/dev_ws/src/diffdrive_arduino/include -I/root/dev_ws/install/serial/include -isystem /opt/ros/foxy/include 
 

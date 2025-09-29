@@ -4,15 +4,15 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/andeptrai/dev_ws/src/serial/src/impl/list_ports/list_ports_linux.cc" "/home/andeptrai/dev_ws/build/serial/CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o"
-  "/home/andeptrai/dev_ws/src/serial/src/impl/unix.cc" "/home/andeptrai/dev_ws/build/serial/CMakeFiles/serial.dir/src/impl/unix.cc.o"
-  "/home/andeptrai/dev_ws/src/serial/src/serial.cc" "/home/andeptrai/dev_ws/build/serial/CMakeFiles/serial.dir/src/serial.cc.o"
+  "/root/dev_ws/src/serial/src/impl/list_ports/list_ports_linux.cc" "/root/dev_ws/build/serial/CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o"
+  "/root/dev_ws/src/serial/src/impl/unix.cc" "/root/dev_ws/build/serial/CMakeFiles/serial.dir/src/impl/unix.cc.o"
+  "/root/dev_ws/src/serial/src/serial.cc" "/root/dev_ws/build/serial/CMakeFiles/serial.dir/src/serial.cc.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 
 # The include file search paths:
 set(CMAKE_CXX_TARGET_INCLUDE_PATH
-  "/home/andeptrai/dev_ws/src/serial/include"
+  "/root/dev_ws/src/serial/include"
   )
 
 # Targets to which this target links.

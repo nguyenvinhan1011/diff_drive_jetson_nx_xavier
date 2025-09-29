@@ -1,6 +1,6 @@
 # CMake generated Testfile for 
 # Source directory: /opt/ros/foxy/src/gtest_vendor
-# Build directory: /home/andeptrai/dev_ws/build/serial/gtest
+# Build directory: /root/dev_ws/build/serial/gtest
 # 
 # This file includes the relevant testing commands required for 
 # testing this directory and lists subdirectories to be tested as well.

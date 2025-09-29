@@ -6,5 +6,5 @@ CXX_FLAGS =   -Wno-missing-field-initializers
 
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/opt/ros/foxy/src/gtest_vendor/include -I/home/andeptrai/dev_ws/src/serial/include -I/opt/ros/foxy/src/gtest_vendor/. 
+CXX_INCLUDES = -I/opt/ros/foxy/src/gtest_vendor/include -I/root/dev_ws/src/serial/include -I/opt/ros/foxy/src/gtest_vendor/. 
 

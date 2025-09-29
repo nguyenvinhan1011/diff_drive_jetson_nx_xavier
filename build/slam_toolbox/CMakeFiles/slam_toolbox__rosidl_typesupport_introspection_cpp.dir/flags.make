@@ -6,5 +6,5 @@ CXX_FLAGS = -O3 -DNDEBUG -fPIC   -Wall -std=gnu++14
 
 CXX_DEFINES = -DQT_NO_KEYWORDS -DRCUTILS_ENABLE_FAULT_INJECTION -DROS_PACKAGE_NAME=\"slam_toolbox\" -Dslam_toolbox__rosidl_typesupport_introspection_cpp_EXPORTS
 
-CXX_INCLUDES = -I/home/andeptrai/dev_ws/build/slam_toolbox -I/home/andeptrai/dev_ws/src/slam_toolbox -I/home/andeptrai/dev_ws/src/slam_toolbox/include -I/usr/include/eigen3 -I/usr/include/suitesparse -I/home/andeptrai/dev_ws/build/slam_toolbox/rosidl_generator_cpp -isystem /opt/ros/foxy/include 
+CXX_INCLUDES = -I/root/dev_ws/build/slam_toolbox -I/root/dev_ws/src/slam_toolbox -I/root/dev_ws/src/slam_toolbox/include -I/usr/include/eigen3 -I/usr/include/suitesparse -I/root/dev_ws/build/slam_toolbox/rosidl_generator_cpp -isystem /opt/ros/foxy/include 
 

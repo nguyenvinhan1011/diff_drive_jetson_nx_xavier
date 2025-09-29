@@ -1,0 +1,4 @@
+Miniterm : python3 -m serial.tools.miniterm /dev/ttyACM0 57600
+RPLidar A2M12 : ros2 launch rplidar_ros rplidar_a2m12_launch.py
+
+
